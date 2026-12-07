@@ -1,0 +1,2434 @@
+[
+  {
+    "source": "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027",
+    "editeur": "Gartner",
+    "date": "2025-06-25",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "The state of AI in 2026: On the road to ROI",
+    "editeur": "McKinsey",
+    "date": "2026-08-25",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "L'utilisation de l'intelligence artificielle se généralise dans les TPE et PME",
+    "editeur": "Ministère de l'Économie (France Num)",
+    "date": "2026-09-28",
+    "url": "https://www.economie.gouv.fr/actualites/lutilisation-de-lintelligence-artificielle-se-generalise-dans-les-tpe-et-pme",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Klarna reinvests in human talent for customer service after AI chatbot push",
+    "editeur": "Customer Experience Dive",
+    "date": "2025-05-09",
+    "url": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Agentforce Pricing",
+    "editeur": "Salesforce",
+    "date": "2026-11-17",
+    "url": "https://www.salesforce.com/agentforce/pricing/",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Microsoft Copilot Studio pricing",
+    "editeur": "Microsoft",
+    "date": "2026-11-17",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Make pricing",
+    "editeur": "Make",
+    "date": "2026-11-17",
+    "url": "https://www.make.com/en/pricing",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Zapier pricing",
+    "editeur": "Zapier",
+    "date": "2026-11-17",
+    "url": "https://zapier.com/pricing",
+    "cite_par": "https://agent-ia.pro/agent-ia-chatbot-automatisation-difference",
+    "article": "Agent IA, chatbot, automatisation, assistant: la différence qui change le budget"
+  },
+  {
+    "source": "Hello bank! lance son assistant conversationnel boosté à l'IA générative",
+    "editeur": "BNP Paribas",
+    "date": "2026-03-11",
+    "url": "https://group.bnpparibas/communique-de-presse/hello-bank-lance-son-assistant-conversationnel-booste-a-l-ia-generative",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "BNP Paribas et Mistral AI prolongent leur partenariat pour accompagner la prochaine phase de déploiement de l'IA générative au sein du Groupe",
+    "editeur": "BNP Paribas",
+    "date": "2026-05-26",
+    "url": "https://group.bnpparibas/communique-de-presse/bnp-paribas-et-mistral-ai-prolongent-leur-partenariat-pour-accompagner-la-prochaine-phase-de-deploiement-de-l-ia-generative-au-sein-du-groupe",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "BNP Paribas and Google Cloud Announce New Partnership on Agentic AI and Cloud Innovation",
+    "editeur": "Google Cloud",
+    "date": "2026-09-24",
+    "url": "https://www.googlecloudpresscorner.com/2026-09-24-BNP-Paribas-and-Google-Cloud-Announce-New-Partnership-on-Agentic-AI-and-Cloud-Innovation",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "BNP Paribas signe un accord de 5 ans avec Google Cloud",
+    "editeur": "Le Monde Informatique",
+    "date": "2026-09-25",
+    "url": "https://www.lemondeinformatique.fr/actualites/lireamp-bnp-paribas-signe-un-accord-de-5-ans-avec-google-cloud-100811.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Après la GenAI, le secteur bancaire investit sur les agents IA",
+    "editeur": "Le Monde Informatique",
+    "date": "2026-01-23",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-apres-la-genai-le-secteur-bancaire-investit-sur-les-agents-ia-99121.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "La Société Générale bascule vers Copilot pour son assistant IA",
+    "editeur": "Le Monde Informatique",
+    "date": "2026-01-20",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-la-societe-generale-bascule-vers-copilot-pour-son-assistant-ia-99084.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "De Treezor à BoursoBank, SOCIETE GENERALE redessine ses priorités numériques",
+    "editeur": "FrenchWeb",
+    "date": "2026-10-07",
+    "url": "https://www.frenchweb.fr/de-treezor-a-boursobank-societe-generale-redessine-ses-priorites-numeriques/463787",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Crédit Agricole crée une société interne pour piloter l'IA",
+    "editeur": "Le Monde Informatique",
+    "date": "2026-06-12",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-credit-agricole-cree-une-societe-interne-pour-piloter-l-ia-100426.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Le Crédit Agricole associe Mistral à la fabrication de sa plateforme d'IA",
+    "editeur": "ActuIA",
+    "date": "2026-10-22",
+    "url": "https://www.actuia.com/actualite/pourquoi-le-credit-agricole-associe-mistral-a-sa-plateforme-dia/",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "The BPCE group is accelerating the adoption of generative artificial intelligence to serve clients, advisors and all employees",
+    "editeur": "Groupe BPCE",
+    "date": "2025-11-19",
+    "url": "https://newsroom-en.groupebpce.fr/news/the-bpce-group-is-accelerating-the-adoption-of-generative-artificial-intelligence-to-serve-clients-advisors-and-all-employees-reaching-the-milestone-of-one-in-two-employees-using-ai-on-a-daily-basis-69302-53927.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "BPCE oriente sa stratégie IA sur l'agentique",
+    "editeur": "Le Monde Informatique",
+    "date": "2025-11-25",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-bpce-oriente-sa-strategie-ia-sur-l-agentique-98580.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "AXA s'associe à Publicis Sapient pour déployer ses agents IA dans l'ensemble du Groupe",
+    "editeur": "Idéal Investisseur",
+    "date": "2026-09-08",
+    "url": "https://www.ideal-investisseur.fr/actions-b/axa-sassocie-a-publicis-sapient-pour-deployer-ses-agents-ia-dans-lensemble-du-groupe/24631.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "AXA renouvelle son partenariat dans l'IA avec l'insurtech française Shift Technology",
+    "editeur": "Fortuneo (Cercle Finance)",
+    "date": "2026-03-05",
+    "url": "https://bourse.fortuneo.fr/actualites/axa-renouvelle-son-partenariat-dans-l-ia-avec-l-insurtech-francaise-shift-technology-9618648",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Covéa and Tractable renew their partnership to leverage AI in auto claims management in France",
+    "editeur": "Tractable",
+    "date": "2026-04-01",
+    "url": "https://tractable.ai/covea-renewal-tractable/",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Groupama expands Continuity partnership in France",
+    "editeur": "Coverager",
+    "date": "2026-09-24",
+    "url": "https://coverager.com/groupama-expands-continuity-partnership-in-france/",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Scaleway, Mistral, Diabolocom : une nouvelle vague technologique pour la MAIF",
+    "editeur": "Scaleway",
+    "date": "2026-09-24",
+    "url": "https://www.scaleway.com/fr/scaleway-mistral-diabolocom-une-nouvelle-vague-technologique-pour-la-maif/",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "MAIF launches ChatGPT app for insurance information and risk prevention",
+    "editeur": "Coverager",
+    "date": "2026-07-07",
+    "url": "https://coverager.com/maif-launches-chatgpt-app-for-insurance-information-and-risk-prevention/",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Qonto launches AI banking agents for European SME customers",
+    "editeur": "The Paypers",
+    "date": "2026-04-29",
+    "url": "https://thepaypers.com/fintech/news/qonto-rolls-out-ai-agents-for-banking-operations-across-600000-sme-customers",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Intelligence artificielle : les nouvelles frontières du risque (discours de Denis Beau)",
+    "editeur": "Banque de France / ACPR",
+    "date": "2026-09-09",
+    "url": "https://www.banque-france.fr/system/files/2026-09/Discours-D-Beau_2026-09-09_ADB-Conference-IA.pdf",
+    "cite_par": "https://agent-ia.pro/agents-ia-banque-assurance-france",
+    "article": "Banques et assurances françaises : ce que font vraiment leurs agents IA"
+  },
+  {
+    "source": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+    "editeur": "Organisation internationale du travail",
+    "date": "2025-05-20",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "New Skills and AI Are Reshaping the Future of Work",
+    "editeur": "FMI",
+    "date": "2026-01-14",
+    "url": "https://www.imf.org/en/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "L'intelligence artificielle, quels effets sur l'emploi ? (Trésor-Éco n° 391)",
+    "editeur": "Direction générale du Trésor",
+    "date": "2026-06-30",
+    "url": "https://www.tresor.economie.gouv.fr/Articles/2026/06/30/l-intelligence-artificielle-quels-effets-sur-l-emploi",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "L'embauche des jeunes recule davantage dans les métiers exposés à l'IA",
+    "editeur": "HEC Paris",
+    "date": "2026-10-09",
+    "url": "https://www.hec.edu/fr/dare/technologie-ia/l-embauche-des-jeunes-recule-davantage-dans-les-metiers-exposes-l-ia",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Les technologies de l'information et de la communication dans les entreprises en 2025 (Insee Première n° 2120)",
+    "editeur": "Insee",
+    "date": "2026-07-21",
+    "url": "https://www.insee.fr/fr/statistiques/9025878",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "The state of AI in 2026: On the road to ROI",
+    "editeur": "McKinsey",
+    "date": "2026-08-25",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Anthropic Economic Index report: Cadences",
+    "editeur": "Anthropic",
+    "date": "2026-06-26",
+    "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+    "editeur": "Microsoft Research (arXiv)",
+    "date": "2026-10-23",
+    "url": "https://arxiv.org/abs/2507.07935",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI",
+    "editeur": "Gartner",
+    "date": "2026-11-05",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Article L2312-8 du Code du travail",
+    "editeur": "Code du travail numérique",
+    "date": "2021-08-25",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2312-8",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Quand le CSE stoppe le déploiement de l'IA",
+    "editeur": "CMS Francis Lefebvre",
+    "date": "2025-04-14",
+    "url": "https://cms.law/fr/fra/a-la-une/quand-le-cse-stoppe-le-deploiement-de-l-ia",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Copilot 365 n'est pas un projet important rendant nécessaire la consultation du CSE",
+    "editeur": "CMS Francis Lefebvre",
+    "date": "2026-03-12",
+    "url": "https://cms.law/fr/fra/legal-updates/copilot-365-n-est-pas-un-projet-important-rendant-necessaire-la-consultation-du-cse",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Déploiement de l'IA: quand les effets comptent plus que la technologie",
+    "editeur": "CMS Francis Lefebvre",
+    "date": "2026-04-13",
+    "url": "https://cms.law/fr/fra/a-la-une/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "IA en entreprise: le dialogue social au coeur du plan présenté par le ministère du Travail",
+    "editeur": "Éditions Tissot",
+    "date": "2026-09-25",
+    "url": "https://www.editions-tissot.fr/actualite/representants-du-personnel-ce/ia-en-entreprise-le-dialogue-social-au-coeur-du-plan-presente-par-le-ministere-du-travail",
+    "cite_par": "https://agent-ia.pro/agents-ia-emploi-etudes",
+    "article": "Agents IA et emploi: ce que disent vraiment les études, et ce qu'elles ne disent pas"
+  },
+  {
+    "source": "Les audacieux de l'IA : 20 cas concrets qui transforment déjà les PME-ETI",
+    "editeur": "Bpifrance et Siparex",
+    "date": "2026-04-01",
+    "url": "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Siemens brings AI to the physical world with Eigen Engineering Agent",
+    "editeur": "Siemens",
+    "date": "2026-04-20",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:72c8b639-ecd8-44f3-b67c-09eb4d6e7528/HQCOPR202604167383EN.pdf",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Siemens expands Industrial Copilot with New generative AI-powered Maintenance Offering",
+    "editeur": "EEJournal",
+    "date": "2025-03-25",
+    "url": "https://www.eejournal.com/industry_news/siemens-expands-industrial-copilot-with-new-generative-ai-powered-maintenance-offering",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Hannover Messe 2026: Schneider Electric unveils agentic manufacturing capabilities powered by Microsoft Azure AI",
+    "editeur": "Technology Record",
+    "date": "2026-04-21",
+    "url": "https://www.technologyrecord.com/article/hannover-messe-2026-schneider-electric-unveils-agentic-manufacturing-capabilities-powered-by-microsoft-azure-ai",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Schneider Electric, NVIDIA & HPE launch industrial AI",
+    "editeur": "IT Brief UK",
+    "date": "2026-10-30",
+    "url": "https://itbrief.co.uk/story/schneider-electric-nvidia-hpe-launch-industrial-ai",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Un compagnon IA épaule les dépannages dans les usines de Husqvarna",
+    "editeur": "Le Monde Informatique",
+    "date": "2025-05-15",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-un-compagnon-ia-epaule-les-depannages-dans-les-usines-de-husqvarna-96788.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Saint-Gobain mise sur l'IA agentique pour ses tests logiciels",
+    "editeur": "Le Monde Informatique",
+    "date": "2025-07-07",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-saint-gobain-mise-sur-l-ia-agentique-pour-ses-tests-logiciels-97351.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Airbus et BMW concluent des accords avec la française Mistral AI pour l'IA, la défense et la sécurité",
+    "editeur": "Euronews",
+    "date": "2026-05-28",
+    "url": "https://fr.euronews.com/business/2026/05/28/airbus-et-bmw-concluent-des-accords-avec-la-francaise-mistral-ai-pour-lia-defense-et-secur",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "How Michelin Is Using AI to Reimagine Process, Product, and Planet, with CDAIO Ambica Rajagopal",
+    "editeur": "CDO Magazine",
+    "date": "2025-07-07",
+    "url": "https://www.cdomagazine.tech/aiml/how-michelin-is-using-ai-to-reimagine-process-product-and-planet-with-cdaio-ambica-rajagopal",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "IA générative : une opportunité à cadrer pour les achats",
+    "editeur": "LeBigData",
+    "date": "2026-02-05",
+    "url": "https://www.lebigdata.fr/ia-generative-achats-efeso-2026",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Renault Group : data et IA au cœur de la transformation supply",
+    "editeur": "Républik Supply",
+    "date": "2026-02-27",
+    "url": "https://www.republikgroup.com/articles/375bde9e-b6b2-f111-a6a7-6045bd9f5987/Renault%20Group%20:%20data%20et%20IA%20au%20c%C5%93ur%20de%20la%20transformation%20supply",
+    "cite_par": "https://agent-ia.pro/agents-ia-industrie-usine",
+    "article": "Agents IA dans l'industrie : de la maintenance aux achats, ce qui marche vraiment"
+  },
+  {
+    "source": "Klarna AI assistant handles two-thirds of customer service chats in its first month",
+    "editeur": "Klarna",
+    "date": "2024-02-27",
+    "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Klarna reinvests in human talent for customer service after AI chatbot push",
+    "editeur": "CX Dive",
+    "date": "2025-05-09",
+    "url": "https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Klarna says its AI agent is doing the work of 853 employees",
+    "editeur": "CX Dive",
+    "date": "2025-11-20",
+    "url": "https://www.customerexperiencedive.com/news/klarna-says-ai-agent-work-853-employees/805987/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Airline Ordered To Compensate A B.C. Man Because Its Chatbot Provided Inaccurate Information",
+    "editeur": "The Legal 500 (Dentons Canada)",
+    "date": "2024-02-23",
+    "url": "https://www.legal500.com/intelligence/canada/technology/airline-ordered-to-compensate-a-bc-man-because-its-chatbot-provided-inaccurate-information",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "B.C. Tribunal Finds Air Canada Liable for Inaccurate Advice Given by Website Chatbot",
+    "editeur": "Deeth Williams Wall",
+    "date": "2024-02",
+    "url": "https://www.dww.com/articles/bc-tribunal-finds-air-canada-liable-for-inaccurate-advice-given-by-website-chatbot",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Cursor AI's own support bot hallucinated its usage policy",
+    "editeur": "The Register",
+    "date": "2025-04-18",
+    "url": "https://www.theregister.com/2025/04/18/cursor_ai_support_bot_lies/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "CBA reverses AI-driven job cuts, admits 'error'",
+    "editeur": "Information Age (ACS)",
+    "date": "2025-08-21",
+    "url": "https://ia.acs.org.au/article/2025/cba-reverses-ai-driven-job-cuts--admits--error-.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Salesforce CEO Marc Benioff says AI agents let him cut 4,000 customer support jobs",
+    "editeur": "Fortune",
+    "date": "2025-09-02",
+    "url": "https://fortune.com/2025/09/02/salesforce-ceo-billionaire-marc-benioff-ai-agents-jobs-layoffs-customer-service-sales/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Bouygues Telecom bascule son service client sur l'IA agentique",
+    "editeur": "Journal du Net",
+    "date": "2025-12-11",
+    "url": "https://www.journaldunet.com/intelligence-artificielle/1546635-bouygues-telecom-mise-sur-l-ia-agentique-pour-ameliorer-son-experience-client/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Bouygues Telecom: les demandes téléphoniques de ses clients traitées par l'agentique",
+    "editeur": "La Revue du Digital",
+    "date": "2026-03-25",
+    "url": "https://www.larevuedudigital.com/bouygues-telecom-les-demandes-telephoniques-de-ses-clients-traitees-par-lagentique/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Agentic Customer Care: Orange utilise l'IA pour un service client téléphonique plus fluide",
+    "editeur": "AlloForfait",
+    "date": "2026-11-12",
+    "url": "https://alloforfait.fr/actualites/155587-agentic-customer-care-orange-utilise-lia-pour-un-service-client-telephonique-plus-fluide.html",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI",
+    "editeur": "Gartner",
+    "date": "2026-11-05",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Gartner Survey Finds Only 27% of Customers Would Try a Chatbot Again After a Negative Experience",
+    "editeur": "Gartner",
+    "date": "2026-09-02",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-02-gartner-finds-only-27-percent-of-customers-would-try-a-chatbot-again-after-a-negative-experience",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "Gartner Survey Reveals Just 4% of Customer Service Leaders Have Achieved the Expected ROI of Their AI Initiatives",
+    "editeur": "Gartner",
+    "date": "2026-11-04",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "L'intelligence artificielle, quels effets sur l'emploi ? (Trésor-Éco n° 391)",
+    "editeur": "Direction générale du Trésor",
+    "date": "2026-06-30",
+    "url": "https://www.tresor.economie.gouv.fr/Articles/2026/06/30/l-intelligence-artificielle-quels-effets-sur-l-emploi",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "EU AI Act Omnibus Agreement: Postponed High-Risk Deadlines and Other Key Changes",
+    "editeur": "Gibson Dunn",
+    "date": "2026-05-27",
+    "url": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+    "cite_par": "https://agent-ia.pro/agents-ia-service-client-retour-experience",
+    "article": "Agents IA au service client: ce que les premiers déploiements ont appris, retours en arrière compris"
+  },
+  {
+    "source": "S3NS obtient la qualification SecNumCloud par l'ANSSI",
+    "editeur": "Next",
+    "date": "2025-12-19",
+    "url": "https://next.ink/215464/s3ns-obtient-la-qualification-secnumcloud-par-lanssi/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "SecNumCloud: Bleu vise désormais une qualification pour la fin d'année",
+    "editeur": "Next",
+    "date": "2026-10-09",
+    "url": "https://next.ink/260765/secnumcloud-bleu-vise-desormais-une-qualification-pour-la-fin-dannee/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "FAQ avant de se lancer dans la qualification SecNumCloud",
+    "editeur": "ANSSI",
+    "date": "2026-11-17",
+    "url": "https://cyber.gouv.fr/enjeux-technologiques/cloud/faq-qualification-secnumcloud/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Prestataires de services d'informatique en nuage (SecNumCloud), prestataires en cours de qualification",
+    "editeur": "ANSSI",
+    "date": "2026-11-17",
+    "url": "https://cyber.gouv.fr/offre-de-service/solutions-certifiees-et-qualifiees/services-de-securite-evalue/solutions-en-cours-de-qualification/prestataires-secnumcloud/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "CLOUD Act",
+    "editeur": "Wikipédia",
+    "date": "2026-11-17",
+    "url": "https://fr.wikipedia.org/wiki/CLOUD_Act",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Mistral AI raises record €3 billion in Samsung-led funding round",
+    "editeur": "Euronews",
+    "date": "2026-09-08",
+    "url": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Mistral AI launches Vibe, expands into industrial AI and announces data center push",
+    "editeur": "VentureBeat",
+    "date": "2026-05-28",
+    "url": "https://venturebeat.com/technology/mistral-ai-launches-vibe-expands-into-industrial-ai-and-announces-data-center-push-to-challenge-openai",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Tarifs Mistral AI",
+    "editeur": "Mistral AI",
+    "date": "2026-11-17",
+    "url": "https://mistral.ai/fr/pricing",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Politique de confidentialité",
+    "editeur": "Mistral AI",
+    "date": "2026-11-17",
+    "url": "https://legal.mistral.ai/terms/privacy-policy",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "LightOn accélère sa croissance mais creuse sa perte nette",
+    "editeur": "Zonebourse / Fortuneo",
+    "date": "2026-09-29",
+    "url": "https://bourse.fortuneo.fr/actualites/lighton-accelere-sa-croissance-mais-creuse-sa-perte-nette-3896345",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "LightOn s'impose dans le secteur public français",
+    "editeur": "Zonebourse / Fortuneo",
+    "date": "2026-06-15",
+    "url": "https://bourse.fortuneo.fr/actualites/lighton-s-impose-dans-le-secteur-public-francais-7277648",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "LightOn, le moteur de recherche des agents IA",
+    "editeur": "LightOn",
+    "date": "2026-11-17",
+    "url": "https://www.lighton.ai/fr",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Dust pricing",
+    "editeur": "Dust",
+    "date": "2026-11-17",
+    "url": "https://dust.tt/home/pricing",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Dust Platform Privacy Policy",
+    "editeur": "Dust",
+    "date": "2026-11-17",
+    "url": "https://dust.tt/home/platform-privacy",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Dust Security",
+    "editeur": "Dust",
+    "date": "2026-11-17",
+    "url": "https://dust.tt/home/security",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "IA: la start-up française H Company lance trois nouveaux modèles agentiques",
+    "editeur": "Euronews",
+    "date": "2025-06-04",
+    "url": "https://fr.euronews.com/2025/06/04/ia-la-start-up-francaise-h-company-lance-trois-nouveaux-modeles-agentiques-pour-etre-au-co",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "H Company",
+    "editeur": "H Company",
+    "date": "2026-11-17",
+    "url": "https://www.hcompany.ai/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Cohere takes over Aleph Alpha shortly after the German startup ousted its original founder",
+    "editeur": "The Decoder",
+    "date": "2026-04-24",
+    "url": "https://the-decoder.com/cohere-takes-over-aleph-alpha-shortly-after-the-german-startup-ousted-its-original-founder/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Cohere, Aleph Alpha combine to target enterprise AI market (Reuters)",
+    "editeur": "The Star",
+    "date": "2026-09-16",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/09/16/cohere-aleph-alpha-combine-to-target-enterprise-ai-market",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Hugging Face pricing",
+    "editeur": "Hugging Face",
+    "date": "2026-11-17",
+    "url": "https://huggingface.co/pricing",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Hugging Face",
+    "editeur": "Wikipedia",
+    "date": "2026-11-17",
+    "url": "https://en.wikipedia.org/wiki/Hugging_Face",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "ANSSI SecNumCloud",
+    "editeur": "OVHcloud",
+    "date": "2026-11-17",
+    "url": "https://www.ovhcloud.com/fr/compliance/secnumcloud/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Generative APIs",
+    "editeur": "Scaleway",
+    "date": "2026-11-17",
+    "url": "https://www.scaleway.com/fr/generative-apis/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Opening the AWS European Sovereign Cloud",
+    "editeur": "AWS",
+    "date": "2026-01-14",
+    "url": "https://aws.amazon.com/blogs/aws/opening-the-aws-european-sovereign-cloud",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Microsoft Plans Claude Processing Inside EU Data Boundary",
+    "editeur": "ERP Today",
+    "date": "2026-11-10",
+    "url": "https://erp.today/microsoft-plans-claude-processing-inside-eu-data-boundary/",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "AI providers and data zones in Make",
+    "editeur": "Make",
+    "date": "2026-11-17",
+    "url": "https://help.make.com/ai-providers-and-data-zones-in-make",
+    "cite_par": "https://agent-ia.pro/agents-ia-souverains-europeens",
+    "article": "Agents IA souverains: les solutions européennes passées au crible, de Mistral aux clouds SecNumCloud"
+  },
+  {
+    "source": "Une petite entreprise révolutionne la gestion des commandes avec une solution d'automatisation qui intègre l'IA",
+    "editeur": "France Num",
+    "date": "2026-01-06",
+    "url": "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/une",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Comment un dirigeant de TPE utilise l'IA comme assistant au quotidien pour développer son activité",
+    "editeur": "France Num",
+    "date": "2026-06-08",
+    "url": "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-6",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Une TPE spécialisée dans le réemploi d'équipements électroniques industriels gagne en performance avec l'IA",
+    "editeur": "France Num",
+    "date": "2025-03-24",
+    "url": "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-0",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "L'utilisation de l'intelligence artificielle se généralise dans les TPE et PME",
+    "editeur": "Ministère de l'Économie",
+    "date": "2026-09-28",
+    "url": "https://www.economie.gouv.fr/actualites/lutilisation-de-lintelligence-artificielle-se-generalise-dans-les-tpe-et-pme",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Baromètre France Num 2026 : 40 % des TPE-PME utilisent l'IA",
+    "editeur": "ActuIA",
+    "date": "2026-10-01",
+    "url": "https://www.actuia.com/actualite/40-des-tpe-pme-utilisent-lia-mais-19-seulement-la-paient/",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Les technologies de l'information et de la communication dans les entreprises en 2025 (Insee Première n° 2120)",
+    "editeur": "Insee",
+    "date": "2026-07-01",
+    "url": "https://www.insee.fr/fr/statistiques/9025878",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Intelligence artificielle et artisanat : usages, conditions de réussite et cadre de confiance",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-10-07",
+    "url": "https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "IArtisans : la CAPEB et la start-up La Bonne Réponse lancent une application IA dédiée aux artisans du bâtiment spécialisés dans la rénovation énergétique",
+    "editeur": "CAPEB",
+    "date": "2025-06-25",
+    "url": "https://www.capeb.fr/www/capeb/media/communique-lancement-iartisans-190625.-vdef.pdf",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "L'IA : votre nouvel apprenti pour gagner du temps au quotidien",
+    "editeur": "CAPEB",
+    "date": "2026-05-12",
+    "url": "https://www.capeb.fr/actualites/l-ia-votre-nouvel-apprenti-pour-gagner-du-temps-au-quotidien",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Fiche 4 : prendre les précautions indispensables à un usage responsable et sécurisé",
+    "editeur": "France Num, CPME et CNIL",
+    "date": "2024-11-01",
+    "url": "https://cnil.fr/sites/cnil/files/2025-03/tpe_pme_ficheia_4_les_precautions_0.pdf",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Qonto launches AI banking agents for European SME customers",
+    "editeur": "The Paypers",
+    "date": "2026-04-29",
+    "url": "https://thepaypers.com/fintech/news/qonto-rolls-out-ai-agents-for-banking-operations-across-600000-sme-customers",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Forfaits et tarifs ChatGPT",
+    "editeur": "OpenAI",
+    "date": "2026-11-16",
+    "url": "https://chatgpt.com/fr-FR/pricing/",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Tarifs Le Chat",
+    "editeur": "Mistral AI",
+    "date": "2026-11-16",
+    "url": "https://mistral.ai/fr/pricing",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Microsoft Copilot pour les PME",
+    "editeur": "Microsoft",
+    "date": "2026-11-16",
+    "url": "https://www.microsoft.com/fr-fr/copilot/solutions/business",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "n8n Plans and Pricing",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/pricing/",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Tarifs Qonto",
+    "editeur": "Qonto",
+    "date": "2026-11-16",
+    "url": "https://qonto.com/fr/pricing",
+    "cite_par": "https://agent-ia.pro/agents-ia-tpe-artisans-independants",
+    "article": "TPE, artisans, cabinets : des agents IA à la mesure des petites structures"
+  },
+  {
+    "source": "Règlement (UE) 2024/1689 établissant des règles harmonisées concernant l'intelligence artificielle",
+    "editeur": "EUR-Lex, Journal officiel de l'Union européenne",
+    "date": "2024-07-12",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32024R1689",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Règlement (UE) 2026/1744 du 8 juillet 2026 (train de mesures omnibus numérique sur l'IA)",
+    "editeur": "EUR-Lex, Journal officiel de l'Union européenne",
+    "date": "2026-07-24",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "AI Act: regulatory framework for AI",
+    "editeur": "Commission européenne",
+    "date": "2026-10-19",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Artificial intelligence: Council gives final green light to simplify and streamline rules",
+    "editeur": "Conseil de l'UE (relais SEAE)",
+    "date": "2026-06-30",
+    "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "How are AI agents addressed within the AI Act?",
+    "editeur": "Commission européenne, AI Act Service Desk",
+    "date": "2026-11-16",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-are-ai-agents-addressed-within-ai-act-0",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Guidelines on transparency obligations for providers and deployers of AI systems",
+    "editeur": "Commission européenne",
+    "date": "2026-07-20",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Commission publishes Code of Practice on marking and labelling AI-generated content",
+    "editeur": "Commission européenne",
+    "date": "2026-06-10",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Article 99 : sanctions (AI Act Explorer)",
+    "editeur": "Future of Life Institute, artificialintelligenceact.eu",
+    "date": "2026-11-16",
+    "url": "https://artificialintelligenceact.eu/article/99/",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Annexe III : systèmes d'IA à haut risque (AI Act Explorer)",
+    "editeur": "Future of Life Institute, artificialintelligenceact.eu",
+    "date": "2026-11-16",
+    "url": "https://artificialintelligenceact.eu/annex/3/",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "IA agentique et protection des données personnelles : équation à inconnues multiples pour les utilisateurs",
+    "editeur": "CNIL et Conseil de l'IA et du numérique",
+    "date": "2026-07-20",
+    "url": "https://www.cnil.fr/sites/default/files/2026-07/ia-cianum-cnil.pdf",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "IA agentique et données personnelles : la CNIL et le Conseil de l'IA et du Numérique publient une note exploratoire",
+    "editeur": "CNIL",
+    "date": "2026-07-20",
+    "url": "https://cnil.fr/fr/ia-agentique-cnil-cianum-note",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Comment déployer une IA générative ? La CNIL apporte de premières précisions",
+    "editeur": "CNIL",
+    "date": "2024-07-18",
+    "url": "https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "IA : la CNIL finalise ses recommandations sur le développement des systèmes d'IA et annonce ses futurs travaux",
+    "editeur": "CNIL",
+    "date": "2025-07-22",
+    "url": "https://cnil.fr/fr/ia-finalisation-recommandations-developpement-des-systemes-ia",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "RGPD, chapitre VIII : voies de recours, responsabilité et sanctions",
+    "editeur": "CNIL",
+    "date": "2016-04-27",
+    "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre8",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Le Sénat valide une régulation de l'IA en mode puzzle",
+    "editeur": "Banque des Territoires",
+    "date": "2026-02-18",
+    "url": "https://www.banquedesterritoires.fr/le-senat-valide-une-regulation-de-lia-en-mode-puzzle",
+    "cite_par": "https://agent-ia.pro/ai-act-agents-ia-obligations-entreprise",
+    "article": "AI Act et agents IA : ce que doit faire votre entreprise, calendrier révisé compris"
+  },
+  {
+    "source": "Renforcement du plan national « Osez l'IA » pour sensibiliser les entreprises",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-06-17",
+    "url": "https://www.entreprises.gouv.fr/espace-presse/renforcement-du-plan-national-osez-lia-pour-sensibiliser-les-entreprises",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Le plan national Osez l'IA",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-11-16",
+    "url": "https://www.entreprises.gouv.fr/osez-lia",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Un an du plan « Osez l'IA » : un premier bilan positif et une nouvelle étape",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-09-03",
+    "url": "https://www.entreprises.gouv.fr/espace-presse/un-du-plan-osez-lia-un-premier-bilan-positif-et-une-nouvelle-etape-pour-accelerer",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Lancement du programme IA Booster France 2030",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2023-06-16",
+    "url": "https://www.entreprises.gouv.fr/la-dge/actualites/lancement-du-programme-ia-booster-france-2030",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "France 2030 : 28 nouveaux lauréats de l'appel à projets « Pionniers de l'IA »",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-06-18",
+    "url": "https://www.entreprises.gouv.fr/espace-presse/france-2030-28-nouveaux-laureats-de-lappel-projets-pionniers-de-lia",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Crédit d'impôt innovation (CII)",
+    "editeur": "Service-public.gouv.fr (Entreprendre)",
+    "date": "2026-02-20",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35494",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Crédit d'impôt recherche (CIR)",
+    "editeur": "Service-public.gouv.fr (Entreprendre)",
+    "date": "2025-02-21",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23533",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Synthèse de la loi de finances pour 2025",
+    "editeur": "Bpifrance Création",
+    "date": "2025-02-17",
+    "url": "https://bpifrance-creation.fr/encyclopedie/syntheses-legislatives-reglementaires/loi-finances/synthese-loi-finances-2025",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Synthèse de la loi de finances pour 2026",
+    "editeur": "Bpifrance Création",
+    "date": "2026-02-20",
+    "url": "https://bpifrance-creation.fr/encyclopedie/syntheses-legislatives-reglementaires/loi-finances/synthese-loi-finances-2026",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Aide aux entreprises primo-utilisatrices d'intelligence artificielle (Région Grand Est)",
+    "editeur": "Les-aides.fr, réseau des CCI",
+    "date": "2025-12-03",
+    "url": "https://les-aides.fr/aide/dSAP3w/region-grand-est/aide-aux-entreprises-primo-utilisatrices-d-intelligence-artificielle.html",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Mon assistant IA (Région Sud)",
+    "editeur": "Les-aides.fr, réseau des CCI",
+    "date": "2026-07-07",
+    "url": "https://les-aides.fr/aide/dCIf3w/region-sud/mon-assistant-ia.html",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Innov'up",
+    "editeur": "Région Île-de-France",
+    "date": "2026-11-16",
+    "url": "https://www.iledefrance.fr/aides-et-appels-a-projets/innovup",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "L'offre régionale pour accélérer son innovation et sa transformation numérique avec l'IA ou la cybersécurité",
+    "editeur": "EDIH Grand Est",
+    "date": "2025-12-01",
+    "url": "https://www.grandestdeveloppement.fr/wp-content/uploads/2025/12/Accelerer-linnovation-et-la-transformation-IA-et-Cyber-en-Grand-Est.pdf",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "European Digital Innovation Hubs",
+    "editeur": "Commission européenne",
+    "date": "2026-11-16",
+    "url": "https://digital-strategy.ec.europa.eu/en/activities/edihs",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Le soutien au plan de développement des compétences des entreprises",
+    "editeur": "France compétences",
+    "date": "2026-02-26",
+    "url": "https://www.francecompetences.fr/fiche-ruf/le-soutien-au-plan-de-developpement-des-competences-des-entreprises/",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Le ministre du Travail lance son plan « Impulsion IA »",
+    "editeur": "Banque des Territoires",
+    "date": "2026-09-23",
+    "url": "https://www.banquedesterritoires.fr/le-ministre-du-travail-lance-son-plan-impulsion-ia",
+    "cite_par": "https://agent-ia.pro/aides-financement-ia-entreprise",
+    "article": "Aides et subventions pour un projet d'IA en entreprise : ce qui existe vraiment fin 2026"
+  },
+  {
+    "source": "Gartner warns 70% of vendor-built AI agent projects face abandonment by 2028",
+    "editeur": "Techstrong.ai",
+    "date": "2026-09-30",
+    "url": "https://techstrong.ai/articles/gartner-warns-70-of-vendor-built-ai-agent-projects-face-abandonment-by-2028/",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Can forward-deployed engineers fix AI? Gartner weighs in",
+    "editeur": "CIO Dive",
+    "date": "2026-10-01",
+    "url": "https://www.ciodive.com/news/can-forward-deployed-engineers-fdes-fix-ai-gartner/831833/",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Over 40% of Agentic AI Projects Will Be Scrapped by 2027, Says Gartner",
+    "editeur": "Outlook Business",
+    "date": "2025-06-25",
+    "url": "https://www.outlookbusiness.com/deeptech/artificial-intelligence/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-says-gartner",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Code de la propriété intellectuelle, articles L131-1 à L131-9",
+    "editeur": "Légifrance",
+    "date": "2026-04-19",
+    "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006278969/2026-04-19",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Clause propriété intellectuelle en prestation de service: sécuriser vos livrables",
+    "editeur": "Swim Legal",
+    "date": "2026-11-05",
+    "url": "https://www.swim.legal/blog/clause-propriete-intellectuelle-prestation-service",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Sous-traitance: exemple de clauses",
+    "editeur": "CNIL",
+    "date": "2017-10-04",
+    "url": "https://www.cnil.fr/fr/sous-traitance-exemple-de-clauses",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Data Act explained",
+    "editeur": "Commission européenne",
+    "date": "2026-11-16",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/data-act-explained",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Litige projet informatique: résilier, récupérer ses données, se faire indemniser d'un échec ERP",
+    "editeur": "Simonnet Avocat",
+    "date": "2026-07-06",
+    "url": "https://www.simonnetavocat.fr/litige-projet-informatique-resilier-recuperer-ses-donnees-se-faire-indemniser-dun-echec-erp/",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Is my data used for model training?",
+    "editeur": "Anthropic",
+    "date": "2026-11-16",
+    "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "TJM de la fonction Développeur·euse IA/Machine Learning",
+    "editeur": "Free-Work",
+    "date": "2026-11-16",
+    "url": "https://www.free-work.com/fr/tech-it/developpeur-ia-machine-learning/rate-tjm-freelance",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Les audacieux de l'IA: 20 cas concrets qui transforment déjà les PME-ETI",
+    "editeur": "Bpifrance Conseil et Siparex",
+    "date": "2026-04-01",
+    "url": "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf",
+    "cite_par": "https://agent-ia.pro/choisir-integrateur-agent-ia-cahier-des-charges",
+    "article": "Choisir son intégrateur d'agents IA et rédiger le cahier des charges"
+  },
+  {
+    "source": "Les audacieux de l'IA: 20 cas concrets qui transforment déjà les PME-ETI",
+    "editeur": "Bpifrance Conseil et Siparex",
+    "date": "2026-04-01",
+    "url": "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Pricing (Claude API)",
+    "editeur": "Anthropic",
+    "date": "2026-11-16",
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "API Pricing",
+    "editeur": "OpenAI",
+    "date": "2026-11-16",
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Pricing",
+    "editeur": "Mistral AI",
+    "date": "2026-11-16",
+    "url": "https://docs.mistral.ai/inference/pricing",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Microsoft 365 Copilot for enterprise",
+    "editeur": "Microsoft",
+    "date": "2026-11-16",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Microsoft 365 Copilot pricing",
+    "editeur": "Microsoft",
+    "date": "2026-11-16",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Copilot Studio pricing",
+    "editeur": "Microsoft",
+    "date": "2026-11-16",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Billing rates and management (Copilot Studio)",
+    "editeur": "Microsoft Learn",
+    "date": "2026-11-16",
+    "url": "https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Agentforce pricing",
+    "editeur": "Salesforce",
+    "date": "2026-11-16",
+    "url": "https://www.salesforce.com/agentforce/pricing/",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "n8n Plans and Pricing",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/pricing/",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "TJM de la fonction Développeur·euse IA/Machine Learning",
+    "editeur": "Free-Work",
+    "date": "2026-11-16",
+    "url": "https://www.free-work.com/fr/tech-it/developpeur-ia-machine-learning/rate-tjm-freelance",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Gartner says agent costs will rise fivefold by 2028 even as tokens get cheaper",
+    "editeur": "VentureBeat",
+    "date": "2026-10-16",
+    "url": "https://venturebeat.com/orchestration/gartner-says-agent-costs-will-rise-fivefold-by-2028-even-as-tokens-get-cheaper-here-is-how-to-keep-them-in-check",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Can forward-deployed engineers fix AI? Gartner weighs in",
+    "editeur": "CIO Dive",
+    "date": "2026-10-01",
+    "url": "https://www.ciodive.com/news/can-forward-deployed-engineers-fdes-fix-ai-gartner/831833/",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "AI Adoption Outruns Financial Returns",
+    "editeur": "ICT Business",
+    "date": "2026-09-09",
+    "url": "https://www.ictbusiness.biz/analysis/ai-adoption-outruns-financial-returns",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Le plan national Osez l'IA",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-09-28",
+    "url": "https://www.entreprises.gouv.fr/osez-lia",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Taux de change (parités quotidiennes) du 11/11/2026",
+    "editeur": "Banque de France",
+    "date": "2026-11-11",
+    "url": "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-de-change-parites-quotidiennes-2026-11-11",
+    "cite_par": "https://agent-ia.pro/cout-agent-ia-entreprise",
+    "article": "Combien coûte un agent IA en entreprise en 2026: construction, fonctionnement et coûts cachés"
+  },
+  {
+    "source": "Baromètre France Num 2026: quatre TPE-PME sur dix utilisent désormais l'intelligence artificielle",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-09-28",
+    "url": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "Les audacieux de l'IA: 20 cas concrets qui transforment déjà les PME-ETI",
+    "editeur": "Bpifrance Conseil et Siparex",
+    "date": "2026-04-01",
+    "url": "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "L'IA dans les PME et ETI françaises: un territoire encore à explorer selon Bpifrance",
+    "editeur": "ActuIA",
+    "date": "2025-06-05",
+    "url": "https://www.actuia.com/actualite/lia-dans-les-pme-et-eti-francaises-un-territoire-encore-a-explorer-selon-bpifrance/",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "Le plan national Osez l'IA",
+    "editeur": "Direction générale des Entreprises",
+    "date": "2026-09-28",
+    "url": "https://www.entreprises.gouv.fr/osez-lia",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "Recommandations de sécurité pour un système d'IA générative",
+    "editeur": "ANSSI",
+    "date": "2024-04-29",
+    "url": "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "Over 40% of Agentic AI Projects Will Be Scrapped by 2027, Says Gartner",
+    "editeur": "Outlook Business",
+    "date": "2025-06-25",
+    "url": "https://www.outlookbusiness.com/deeptech/artificial-intelligence/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-says-gartner",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "AI Adoption Outruns Financial Returns",
+    "editeur": "ICT Business",
+    "date": "2026-09-09",
+    "url": "https://www.ictbusiness.biz/analysis/ai-adoption-outruns-financial-returns",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "EU AI Act: AI Omnibus formally adopted",
+    "editeur": "Addleshaw Goddard",
+    "date": "2026-07-01",
+    "url": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-ai-omnibus-formally-adopted/",
+    "cite_par": "https://agent-ia.pro/deployer-agent-ia-pme-methode",
+    "article": "Déployer un premier agent IA en PME: la méthode en 90 jours"
+  },
+  {
+    "source": "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027",
+    "editeur": "Gartner",
+    "date": "2025-06-25",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "The GenAI Divide: State of AI in Business 2025",
+    "editeur": "MIT NANDA",
+    "date": "2025-07",
+    "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "MIT report: 95% of generative AI pilots at companies are failing",
+    "editeur": "Fortune",
+    "date": "2025-08-18",
+    "url": "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "The state of AI in 2026: On the road to ROI",
+    "editeur": "McKinsey",
+    "date": "2026-08-25",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "The Root Causes of Failure for Artificial Intelligence Projects and How They Can Succeed",
+    "editeur": "RAND Corporation",
+    "date": "2024-08-13",
+    "url": "https://www.rand.org/pubs/research_reports/RRA2680-1.html",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "AI project failure rates are on the rise: report",
+    "editeur": "CIO Dive",
+    "date": "2025-03-14",
+    "url": "https://www.ciodive.com/news/ai-project-fail-data-spglobal/742590/",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "Gartner Survey Reveals Just 4% of Customer Service Leaders Have Achieved the Expected ROI of Their AI Initiatives",
+    "editeur": "Gartner",
+    "date": "2026-11-04",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI",
+    "editeur": "Gartner",
+    "date": "2026-11-05",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "Les technologies de l'information et de la communication dans les entreprises en 2025 (Insee Première n° 2120)",
+    "editeur": "Insee",
+    "date": "2026-07-21",
+    "url": "https://www.insee.fr/fr/statistiques/9025878",
+    "cite_par": "https://agent-ia.pro/echec-projets-ia-agentique-causes",
+    "article": "Échec des projets d'IA agentique: ce que disent vraiment les études, et ce que font ceux qui réussissent"
+  },
+  {
+    "source": "Introducing the Model Context Protocol",
+    "editeur": "Anthropic",
+    "date": "2024-11-25",
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)",
+    "editeur": "Linux Foundation",
+    "date": "2025-12-09",
+    "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Announcing the Agent2Agent Protocol (A2A)",
+    "editeur": "Google for Developers",
+    "date": "2025-04-09",
+    "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "A2A Protocol Surpasses 150 Organizations, Lands in Major Cloud Platforms, and Sees Enterprise Production Use in First Year",
+    "editeur": "Linux Foundation",
+    "date": "2026-04-09",
+    "url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "A2A joins AAIF's open agentic stack",
+    "editeur": "Agentic AI Foundation",
+    "date": "2026-08-17",
+    "url": "https://aaif.io/blog/a2a-joins-aaif",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Linux Foundation Newsletter: September 2026",
+    "editeur": "Linux Foundation",
+    "date": "2026-09-01",
+    "url": "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-september-2026",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "The 2026-07-28 MCP specification release",
+    "editeur": "Model Context Protocol (blog officiel)",
+    "date": "2026-07-28",
+    "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Introducing the MCP Registry",
+    "editeur": "Model Context Protocol (blog officiel)",
+    "date": "2025-09-08",
+    "url": "https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "GitHub MCP Exploited: Accessing private repositories via MCP",
+    "editeur": "Invariant Labs",
+    "date": "2025-05-26",
+    "url": "https://invariantlabs.ai/blog/mcp-github-vulnerability",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Critical RCE Vulnerability in mcp-remote: CVE-2025-6514",
+    "editeur": "JFrog",
+    "date": "2025-07-09",
+    "url": "https://jfrog.com/blog/2025-6514-critical-mcp-remote-rce-vulnerability/",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "Researchers Discover First Malicious MCP Server in Rogue Postmark-MCP Package Used to Steal User Emails",
+    "editeur": "ThaiCERT",
+    "date": "2025-10-01",
+    "url": "https://www.thaicert.or.th/?p=9695",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "IA agentique et protection des données personnelles : équation à inconnues multiples pour les utilisateurs",
+    "editeur": "CNIL et Conseil de l'IA et du numérique",
+    "date": "2026-07-20",
+    "url": "https://www.cnil.fr/sites/default/files/2026-07/ia-cianum-cnil.pdf",
+    "cite_par": "https://agent-ia.pro/mcp-a2a-protocoles-agents-ia",
+    "article": "MCP, A2A : les protocoles qui branchent les agents IA sur vos outils, expliqués aux dirigeants"
+  },
+  {
+    "source": "n8n raises $180m Series C",
+    "editeur": "n8n",
+    "date": "2025-10-09",
+    "url": "https://blog.n8n.io/series-c/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "n8n Plans and Pricing",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/pricing/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Release notes",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/release-notes/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "AI Agent node documentation",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "MCP Server Trigger node documentation",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcptrigger/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Human-in-the-loop for AI tool calls",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/advanced-ai/human-in-the-loop-tools/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Guardrails node documentation",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.guardrails/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Evaluations overview",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/advanced-ai/evaluations/overview/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Cloud data management",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://docs.n8n.io/manage-cloud/cloud-data-management/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Security",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/legal/security/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Legal",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/legal/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "LICENSE.md (Sustainable Use License)",
+    "editeur": "n8n sur GitHub",
+    "date": "2026-11-16",
+    "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Vodafone case study",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/case-studies/vodafone/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Stepstone case study",
+    "editeur": "n8n",
+    "date": "2026-11-16",
+    "url": "https://n8n.io/case-studies/stepstone/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Building effective agents",
+    "editeur": "Anthropic",
+    "date": "2024-12-19",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "LLM01:2025 Prompt Injection",
+    "editeur": "OWASP",
+    "date": "2026-11-16",
+    "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "cite_par": "https://agent-ia.pro/n8n-ia-agentique",
+    "article": "n8n et IA agentique : orchestrer des agents IA en entreprise, le guide 2026"
+  },
+  {
+    "source": "Microsoft Copilot Studio pricing",
+    "editeur": "Microsoft",
+    "date": "2026-11-17",
+    "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Data locations in Copilot Studio",
+    "editeur": "Microsoft Learn",
+    "date": "2026-11-17",
+    "url": "https://learn.microsoft.com/microsoft-copilot-studio/data-location",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Microsoft Plans Claude Processing Inside EU Data Boundary",
+    "editeur": "ERP Today",
+    "date": "2026-11-10",
+    "url": "https://erp.today/microsoft-plans-claude-processing-inside-eu-data-boundary/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Agentforce Pricing",
+    "editeur": "Salesforce",
+    "date": "2026-11-17",
+    "url": "https://www.salesforce.com/agentforce/pricing/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Salesforce Launches Hyperforce EU Operating Zone to Give Customers More Control of Their Data",
+    "editeur": "Salesforce",
+    "date": "2023-03-02",
+    "url": "https://www.salesforce.com/news/press-releases/2023/03/02/hyperforce-eu-operating-zone-news/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Google launches Gemini Enterprise",
+    "editeur": "9to5Google",
+    "date": "2025-10-09",
+    "url": "https://9to5google.com/2025/10/09/google-gemini-enterprise/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Gemini Enterprise editions",
+    "editeur": "Google Cloud",
+    "date": "2026-11-17",
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/editions",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "ServiceNow moves beyond the sidecar AI era",
+    "editeur": "iTWire",
+    "date": "2026-04-13",
+    "url": "https://itwire.com/business-it-news/data/servicenow-moves-beyond-the-sidecar-ai-era,-giving-customers-a-complete-ai-native-experience-across-all-products-and-packages.html",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "ServiceNow ends AI add-on, adds Context Engine",
+    "editeur": "Constellation Research",
+    "date": "2026-04-09",
+    "url": "https://www.constellationr.com/insights/news/servicenow-ends-ai-add-adds-context-engine-aims-scale-now-platform-usage",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "OpenAI launches a way for enterprises to build and manage AI agents",
+    "editeur": "TechCrunch",
+    "date": "2026-02-05",
+    "url": "https://techcrunch.com/2026/02/05/openai-launches-a-way-for-enterprises-to-build-and-manage-ai-agents",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "OpenAI launches AgentKit to help developers build and ship AI agents",
+    "editeur": "TechCrunch",
+    "date": "2025-10-06",
+    "url": "https://techcrunch.com/2025/10/06/openai-launches-agentkit-to-help-developers-build-and-ship-ai-agents",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "OpenAI launches data residency in Europe",
+    "editeur": "TechCrunch",
+    "date": "2025-02-06",
+    "url": "https://techcrunch.com/2025/02/06/openai-launches-data-residency-in-europe",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Claude pricing",
+    "editeur": "Anthropic",
+    "date": "2026-11-17",
+    "url": "https://claude.com/pricing",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Déployez Claude en toute confiance, où que vous soyez",
+    "editeur": "Anthropic",
+    "date": "2026-11-17",
+    "url": "https://claude.com/fr/regional-compliance",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Anthropic launches Claude Managed Agents for businesses",
+    "editeur": "TestingCatalog",
+    "date": "2026-04-08",
+    "url": "https://www.testingcatalog.com/anthropic-launches-claude-managed-agents-for-businesses/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Tarifs Mistral AI",
+    "editeur": "Mistral AI",
+    "date": "2026-11-17",
+    "url": "https://mistral.ai/fr/pricing",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Mistral AI launches Vibe, expands into industrial AI and announces data center push",
+    "editeur": "VentureBeat",
+    "date": "2026-05-28",
+    "url": "https://venturebeat.com/technology/mistral-ai-launches-vibe-expands-into-industrial-ai-and-announces-data-center-push-to-challenge-openai",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Dust pricing",
+    "editeur": "Dust",
+    "date": "2026-11-17",
+    "url": "https://dust.tt/home/pricing",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Amazon Quick pricing",
+    "editeur": "AWS",
+    "date": "2026-11-17",
+    "url": "https://aws.amazon.com/quick/pricing/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Amazon Bedrock AgentCore is now generally available",
+    "editeur": "AWS",
+    "date": "2025-10-13",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "n8n Plans and Pricing",
+    "editeur": "n8n",
+    "date": "2026-11-17",
+    "url": "https://n8n.io/pricing/",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Make pricing",
+    "editeur": "Make",
+    "date": "2026-11-17",
+    "url": "https://www.make.com/en/pricing",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "AI providers and data zones in Make",
+    "editeur": "Make",
+    "date": "2026-11-17",
+    "url": "https://help.make.com/ai-providers-and-data-zones-in-make",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Zapier pricing",
+    "editeur": "Zapier",
+    "date": "2026-11-17",
+    "url": "https://zapier.com/pricing",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027",
+    "editeur": "Gartner",
+    "date": "2025-06-25",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+    "cite_par": "https://agent-ia.pro/plateformes-agents-ia-entreprise-comparatif",
+    "article": "Plateformes d'agents IA en entreprise: le comparatif 2026, de Copilot Studio à n8n"
+  },
+  {
+    "source": "Gartner: agentic AI adoption is outpacing enterprise governance",
+    "editeur": "CDO Magazine",
+    "date": "2026-11-09",
+    "url": "https://www.cdomagazine.tech/aiml/gartner-agentic-ai-adoption-is-outpacing-enterprise-governance",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Over 40% of agentic AI projects will be scrapped by 2027, Gartner says",
+    "editeur": "Reuters, via The Star",
+    "date": "2025-06-25",
+    "url": "https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "AI agents to power 40% of enterprise apps by 2026, says Gartner",
+    "editeur": "IT Brief",
+    "date": "2025-08-26",
+    "url": "https://itbrief.news/story/ai-agents-to-power-40-of-enterprise-apps-by-2026-says-gartner",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Building effective agents",
+    "editeur": "Anthropic",
+    "date": "2024-12-19",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "editeur": "arXiv",
+    "date": "2022-10-06",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "editeur": "arXiv",
+    "date": "2023-03-20",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "editeur": "arXiv",
+    "date": "2023-04-07",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones",
+    "editeur": "LangChain",
+    "date": "2025-10-22",
+    "url": "https://www.langchain.com/blog/langchain-langgraph-1dot0",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Offiziell verfügbar: Microsoft Agent Framework 1.0",
+    "editeur": "Microsoft",
+    "date": "2026-04-14",
+    "url": "https://www.microsoft.com/de-de/techwiese/news/offiziell-verfuegbar-microsoft-agent-framework-10.aspx",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Donating the Model Context Protocol and establishing the Agentic AI Foundation",
+    "editeur": "Anthropic",
+    "date": "2025-12-09",
+    "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Agentic AI Foundation welcomes 57 new members",
+    "editeur": "Linux Foundation",
+    "date": "2026-08-13",
+    "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-welcomes-57-new-members-gaining-major-financial-services-players-and-apac-leaders?hs_amp=true",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Linux Foundation Launches the Agent2Agent Protocol Project",
+    "editeur": "Linux Foundation",
+    "date": "2025-06-23",
+    "url": "https://linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Introducing Gemini Enterprise",
+    "editeur": "Google Cloud",
+    "date": "2025-10-09",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "LLM01:2025 Prompt Injection",
+    "editeur": "OWASP",
+    "date": "2026-11-16",
+    "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "OWASP Top 10 for Agentic Applications for 2026",
+    "editeur": "OWASP",
+    "date": "2025-12-09",
+    "url": "https://genai.owasp.org/resource/2025-12-09/owasp-top-10-for-agentic-applications-for-2026",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "EchoLeak AI attack enabled theft of sensitive data via Microsoft 365 Copilot",
+    "editeur": "SecurityWeek",
+    "date": "2025-06-12",
+    "url": "https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet",
+    "editeur": "Brave",
+    "date": "2025-08-20",
+    "url": "https://brave.com/blog/comet-prompt-injection/",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "EU Digital Omnibus on AI enters into force",
+    "editeur": "National Law Review",
+    "date": "2026-07-27",
+    "url": "https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "How Bpifrance deployed agentic AI across 500 employees with Artefact and Dust",
+    "editeur": "Artefact",
+    "date": "2026-11-16",
+    "url": "https://www.artefact.com/client-cases/bpifrance-artefact-dust-deployed-agentic-ai/",
+    "cite_par": "https://agent-ia.pro/rapport-ia-agentique",
+    "article": "IA agentique : l'état de l'art fin 2026, des architectures aux risques"
+  },
+  {
+    "source": "Discovering cryptographic weaknesses with Claude",
+    "editeur": "Anthropic",
+    "date": "2026-07-28",
+    "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "Post-Quantum Cryptography: Additional Digital Signature Schemes",
+    "editeur": "NIST, Computer Security Resource Center",
+    "date": "2026-10-13",
+    "url": "https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+    "editeur": "NIST",
+    "date": "2024-08-13",
+    "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography",
+    "editeur": "États membres de l'UE et Commission européenne",
+    "date": "2025-06-23",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "Avis de l'ANSSI sur la migration vers la cryptographie post-quantique (suivi 2023)",
+    "editeur": "ANSSI",
+    "date": "2023-12-21",
+    "url": "https://messervices.cyber.gouv.fr/guides/avis-de-lanssi-sur-la-migration-vers-la-cryptographie-post-quantique-0",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "Code civil, article 1367",
+    "editeur": "Légifrance",
+    "date": "2016-10-01",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032042456",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "Décret n° 2017-1416 du 28 septembre 2017 relatif à la signature électronique",
+    "editeur": "Légifrance, Journal officiel",
+    "date": "2017-09-30",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035676246",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "ETSI EN 319 142-1 V1.2.1, PAdES digital signatures, Part 1: Building blocks and PAdES baseline signatures",
+    "editeur": "ETSI",
+    "date": "2024-01",
+    "url": "https://www.etsi.org/deliver/etsi_en/319100_319199/31914201/01.02.01_60/en_31914201v010201p.pdf",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "RFC 9162, Certificate Transparency Version 2.0",
+    "editeur": "IETF, RFC Editor",
+    "date": "2021-12",
+    "url": "https://www.rfc-editor.org/rfc/rfc9162.html",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "OpenTimestamps",
+    "editeur": "OpenTimestamps",
+    "date": "2026-11-30",
+    "url": "https://opentimestamps.org/",
+    "cite_par": "https://agent-ia.pro/signature-electronique-post-quantique-ia-contrats",
+    "article": "L'IA a-t-elle cassé la signature électronique ? Ce que vos contrats risquent vraiment"
+  },
+  {
+    "source": "Accenture Completes Acquisition of Faculty",
+    "editeur": "Accenture",
+    "date": "2026-03-16",
+    "url": "https://newsroom.accenture.com/news/2026/accenture-completes-acquisition-of-faculty",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Richard Traherne appointed as new CEO of Cambridge Consultants",
+    "editeur": "Cambridge Consultants",
+    "date": "2026-04-10",
+    "url": "https://www.cambridgeconsultants.com/richard-traherne-appointed-as-new-ceo-of-cambridge-consultants/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Deeper Insights - Out of Business",
+    "editeur": "Clutch",
+    "date": "2026-11-16",
+    "url": "https://clutch.co/profile/deeper-insights",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Deeper Insights, page d'accueil",
+    "editeur": "Deeper Insights",
+    "date": "2026-11-16",
+    "url": "https://deeperinsights.com/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Brainpool AI",
+    "editeur": "Clutch",
+    "date": "2026-11-16",
+    "url": "https://clutch.co/profile/brainpool-ai",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "We're Joining KMS Technology: Our Next Chapter Begins",
+    "editeur": "Addepto",
+    "date": "2026-03-17",
+    "url": "https://addepto.com/blog/were-joining-kms-technology-our-next-chapter-begins/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "AI-Based Luggage Tracking System and Digital Twin",
+    "editeur": "Addepto",
+    "date": "2026-11-16",
+    "url": "https://addepto.com/case-studies/air-transport-communications-and-information-technology/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Woodward cuts manual work by 30% with Addepto",
+    "editeur": "CaseStudies.com",
+    "date": "2026-11-16",
+    "url": "https://www.casestudies.com/company/addepto/case-study/woodward-cuts-manual-work-by-30-with-addepto",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "About us",
+    "editeur": "Alexander Thamm [at]",
+    "date": "2026-11-16",
+    "url": "https://www.alexanderthamm.com/en/about-us/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Alexander Thamm [at] Supports BMDS with Technical Expertise in Agentic AI",
+    "editeur": "Alexander Thamm [at]",
+    "date": "2026-02-20",
+    "url": "https://www.alexanderthamm.com/en/blog/international-ai-award-for-the-federal-republic-of-germany/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Top Rankings in the DACH Market: BARC study",
+    "editeur": "Alexander Thamm [at]",
+    "date": "2026-03-11",
+    "url": "https://www.alexanderthamm.com/en/blog/barc-study-q1-2026/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Artefact acquires international process automation consultancy OFI Services",
+    "editeur": "Consultancy.eu",
+    "date": "2026-06-03",
+    "url": "https://www.consultancy.eu/news/13788/artefact-acquires-international-process-automation-consultancy-ofi-services",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "How Bpifrance deployed agentic AI across 500 employees with Artefact and Dust",
+    "editeur": "Artefact",
+    "date": "2026-11-16",
+    "url": "https://www.artefact.com/client-cases/bpifrance-artefact-dust-deployed-agentic-ai/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Converteo industrialise l'IA agentique avec Google Cloud",
+    "editeur": "Google Cloud",
+    "date": "2025-10-29",
+    "url": "https://cloud.google.com/blog/fr/topics/clients/converteo-industrialise-lia-agentique-avec-google-cloud?hl=fr",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Converteo 2025 review: agentic AI",
+    "editeur": "Dékuple",
+    "date": "2026-08-11",
+    "url": "https://dekuple.com/en/converteo-2025-review-agentic-ai/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Datatonic Announces Acquisition of Syntio",
+    "editeur": "Datatonic",
+    "date": "2025-04-25",
+    "url": "https://datatonic.com/insights/acquisition-syntio-expansion/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Datatonic",
+    "editeur": "Perwyn",
+    "date": "2026-11-16",
+    "url": "https://www.perwyn.com/investments/datatonic",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Planning Perfect Holidays Faster with Generative AI (Hotelplan)",
+    "editeur": "Datatonic",
+    "date": "2026-11-16",
+    "url": "https://datatonic.com/case-studies/hotelplan-generative-ai/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Wizards of the Coast Generative AI",
+    "editeur": "Datatonic",
+    "date": "2026-11-16",
+    "url": "https://datatonic.com/case-studies/generative-ai-wizards-of-the-coast/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Ekimetrics team",
+    "editeur": "Ekimetrics",
+    "date": "2026-11-16",
+    "url": "https://ekimetrics.com/about-us/ekimetrics-team",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Ekimetrics signs first acquisition (Actable)",
+    "editeur": "Ekimetrics",
+    "date": "2026-02-02",
+    "url": "https://ekimetrics.com/articles/ekimetrics-signs-first-acquisition-moving-towards-global-leadership-in-data-and-ai-deployment",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Ekimetrics reshapes its executive governance as part of Elevate",
+    "editeur": "Ekimetrics",
+    "date": "2025-06-03",
+    "url": "https://www.ekimetrics.com/articles/ekimetrics-reshapes-its-executive-governance-as-part-of-elevate-its-2028-strategic-plan-to-become-the-global-leader-in-ai-deployment-at-scale",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Understanding the links between creative execution and marketing effectiveness",
+    "editeur": "Media Week Awards",
+    "date": "2026-11-16",
+    "url": "https://mediaweekawards.co.uk/finalists/understanding-the-links-between-creative-execution-and-marketing-effectiveness-u0001",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Our history",
+    "editeur": "ML6",
+    "date": "2026-11-16",
+    "url": "https://www.ml6.eu/en/ml6-explained/about/history",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Actief Interim: Voice AI",
+    "editeur": "ML6",
+    "date": "2026-11-16",
+    "url": "https://ml6.eu/en/customers/cases/actief-interim",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "ML6 News",
+    "editeur": "ML6",
+    "date": "2026-11-16",
+    "url": "https://www.ml6.eu/en/news?hsLang=de",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Our ecosystem",
+    "editeur": "statworx",
+    "date": "2026-11-16",
+    "url": "https://www.statworx.com/en/ecosystem",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "How statworx and Condor are scaling AI across the enterprise",
+    "editeur": "PR Newswire",
+    "date": "2026-07-22",
+    "url": "https://www.prnewswire.com/de/pressemitteilungen/how-statworx-and-condor-are-scaling-ai-across-the-enterprise-302831185.html",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Case studies",
+    "editeur": "statworx",
+    "date": "2026-11-16",
+    "url": "https://www.statworx.com/en/case-studies",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "hagebau CustomGPT chatbot",
+    "editeur": "statworx",
+    "date": "2026-11-16",
+    "url": "https://statworx.com/en/case-studies/hagebau-customgpt-chatbot",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Theodo, page d'accueil",
+    "editeur": "Theodo",
+    "date": "2026-11-16",
+    "url": "https://www.theodo.com/en-uk",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Data expertise",
+    "editeur": "Theodo",
+    "date": "2026-11-16",
+    "url": "https://www.theodo.com/en-fr/expertise/data",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Shippeo: agents IA, trajectoire agent as a service",
+    "editeur": "Theodo",
+    "date": "2026-11-16",
+    "url": "https://www.theodo.com/en-fr/client-stories/shippeo-agents-ia-trajectoire-agent-as-a-service",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Rizoa: an AI agent for in-store teams",
+    "editeur": "Theodo",
+    "date": "2026-11-16",
+    "url": "https://www.theodo.com/en-fr/client-stories/rizoa-an-ai-agent-for-in-store-teams",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Unit8, page d'accueil",
+    "editeur": "Unit8",
+    "date": "2026-11-16",
+    "url": "https://unit8.com/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Unit8 becomes official OpenAI services partner in the DACH region",
+    "editeur": "GGBA",
+    "date": "2025-06-16",
+    "url": "https://ggba.swiss/en/unit8-becomes-official-openai-services-partner-in-the-dach-region/",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  },
+  {
+    "source": "Darts: User-Friendly Modern Machine Learning for Time Series",
+    "editeur": "arXiv",
+    "date": "2021-10-06",
+    "url": "https://arxiv.org/abs/2110.03224",
+    "cite_par": "https://agent-ia.pro/top-agences-ia-2026",
+    "article": "Top 10 des agences d'IA en Europe en 2026 : les cabinets de taille intermédiaire qui livrent"
+  }
+]
