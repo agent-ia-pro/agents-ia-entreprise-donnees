@@ -1,0 +1,43 @@
+﻿code_nace_rev2_1;secteur;taille;taux_ia_2026_estime;borne_basse;borne_haute;taux_2_technologies_ou_plus;taux_3_technologies_ou_plus;taux_ia_2025_estime;entreprises_2025;entreprises_utilisatrices_ordre_de_grandeur
+C10-C18;Agroalimentaire, textile, bois, papier;10 à 49 salariés;23;14,8;33,9;11,6;6,7;10,5;10586;2432
+C10-C18;Agroalimentaire, textile, bois, papier;50 à 249 salariés;41,3;29;54,7;23,5;14,8;24,2;1445;597
+C10-C18;Agroalimentaire, textile, bois, papier;250 salariés et plus;71,6;59,4;81,2;55,9;44,5;53;447;320
+C19-C23;Chimie, pharmacie, plastique, verre;10 à 49 salariés;26,7;17,5;38,5;19,3;10,5;13,1;1572;420
+C19-C23;Chimie, pharmacie, plastique, verre;50 à 249 salariés;46,2;33,3;59,6;35,9;22,2;29;697;322
+C19-C23;Chimie, pharmacie, plastique, verre;250 salariés et plus;75,5;64,2;84,1;69,8;56,8;59,1;330;249
+C24_C25;Métallurgie, produits métalliques;10 à 49 salariés;13,8;8,5;21,6;8,8;4,4;10,7;3707;512
+C24_C25;Métallurgie, produits métalliques;50 à 249 salariés;27,4;18;39,4;18,4;10;24,5;789;216
+C24_C25;Métallurgie, produits métalliques;250 salariés et plus;57,5;44;69,9;48,2;33,9;53,5;199;114
+C26-C33;Machines, électronique, véhicules, meubles;10 à 49 salariés;31,2;20,9;43,9;19,2;11,3;16,6;5004;1564
+C26-C33;Machines, électronique, véhicules, meubles;50 à 249 salariés;51,7;38,4;64,8;35,8;23,6;35,1;1393;721
+C26-C33;Machines, électronique, véhicules, meubles;250 salariés et plus;79,3;69,1;86,8;69,7;58,7;65,7;508;403
+D_E;Énergie, eau, déchets;10 à 49 salariés;25,5;16,6;37;18,4;13;12,7;1047;267
+D_E;Énergie, eau, déchets;50 à 249 salariés;47;34;60,3;36,8;28,5;30,2;259;122
+D_E;Énergie, eau, déchets;250 salariés et plus;81,4;71,8;88,3;76,8;71,8;67,9;97;79
+F;Construction;10 à 49 salariés;16,1;10;24,8;8,8;4,4;8,2;25656;4134
+F;Construction;50 à 249 salariés;38,1;26,4;51,5;23,6;13,3;24,8;2017;769
+F;Construction;250 salariés et plus;75,7;64,4;84,3;64,2;49,9;62,2;256;194
+G46;Commerce de gros;10 à 49 salariés;32,1;21,6;44,9;19,6;10,8;15,6;11532;3707
+G46;Commerce de gros;50 à 249 salariés;47,9;34,9;61,3;32;19,5;29,2;2355;1129
+G46;Commerce de gros;250 salariés et plus;75,7;64,5;84,3;64,7;51,5;58,1;565;428
+G47;Commerce de détail;10 à 49 salariés;20,1;12,8;30,2;10,6;5,5;8,3;20509;4129
+G47;Commerce de détail;50 à 249 salariés;32,9;22,2;45,7;18,7;10,4;16,9;3107;1021
+G47;Commerce de détail;250 salariés et plus;62,4;49,1;74,1;47,3;33,5;40,5;675;421
+H;Transport et entreposage;10 à 49 salariés;14,2;8,8;22,1;8,5;4,4;6;7861;1115
+H;Transport et entreposage;50 à 249 salariés;30,3;20,2;42,8;19,5;11,1;16,2;1650;500
+H;Transport et entreposage;250 salariés et plus;64,7;51,6;75,9;54;40,4;44,6;429;278
+I;Hébergement et restauration;10 à 49 salariés;23,3;15;34,4;13,6;7,8;10,5;20559;4799
+I;Hébergement et restauration;50 à 249 salariés;42,4;30;55,9;27,6;17,4;24,6;2008;851
+I;Hébergement et restauration;250 salariés et plus;68,1;55,4;78,6;56;44,1;48,4;317;216
+J;Édition, audiovisuel, médias;10 à 49 salariés;76;64,9;84,5;57,1;43,6;55,2;2022;1538
+J;Édition, audiovisuel, médias;50 à 249 salariés;87,9;80,8;92,6;75,2;64,5;76,4;554;487
+J;Édition, audiovisuel, médias;250 salariés et plus;95,2;92;97,1;90,5;86,5;89,8;140;133
+K;Informatique et télécoms;10 à 49 salariés;83,1;74,1;89,4;70,7;58,8;55,2;4295;3569
+K;Informatique et télécoms;50 à 249 salariés;91,8;86,7;95,1;84,6;77;76,5;836;768
+K;Informatique et télécoms;250 salariés et plus;96,8;94,7;98,1;94,5;92,2;89,8;234;227
+N;Conseil, droit, comptabilité, ingénierie;10 à 49 salariés;45,7;32,9;59,1;33,6;21,9;29,9;16639;7604
+N;Conseil, droit, comptabilité, ingénierie;50 à 249 salariés;63,6;50,4;75;51,1;37,4;50,5;2242;1425
+N;Conseil, droit, comptabilité, ingénierie;250 salariés et plus;86,6;79;91,8;81,7;74,1;78,9;443;384
+O;Intérim, nettoyage, sécurité, location;10 à 49 salariés;26,3;17,2;38,1;17,1;10,8;16,3;11646;3067
+O;Intérim, nettoyage, sécurité, location;50 à 249 salariés;37,1;25,6;50,4;25,3;17,1;27;2923;1085
+O;Intérim, nettoyage, sécurité, location;250 salariés et plus;63,3;50,1;74,8;53,2;43,7;51,7;717;454
