@@ -1,0 +1,9 @@
+﻿code_cas_usage;cas_usage;coeur_ia_nb_marches;coeur_ia_montant_eur_ht;coeur_ia_part_pct;coeur_ia_mediane_eur_ht;elargi_nb_marches;elargi_montant_eur_ht;elargi_part_pct;coeur_2020_eur;coeur_2021_eur;coeur_2022_eur;coeur_2023_eur;coeur_2024_eur;coeur_2025_eur;coeur_2026_eur
+sante_imagerie_ia;Santé, imagerie et aide au diagnostic;31;165964670;21,1;227264;37;417409953;34,4;5640750;387500;534000;2729545;12275264;113965745;30431866
+infra_calcul_plateformes;Calcul GPU, plateformes et MLOps;14;227001346;28,8;387096;17;253065679;20,9;0;274191;3537124;0;75225000;3132422;144832609
+ia_generative_agents;IA générative, assistants et agents IA;64;176219768;22,4;90930;68;176628149;14,6;702246;422500;515380;85236;1970159;10273442;162250806
+data_predictif_decision;Data science, prédiction et pilotage;103;84493181;10,7;109570;119;146931420;12,1;3626699;14866190;3115682;4252817;16989809;6450809;35191175
+formation_conseil_gouvernance;Formation, conseil et gouvernance IA;168;90187092;11,5;50000;218;155258733;12,8;267246;592910;0;172325;52556116;20753801;15844694
+vision_securite_terrain;Vision par ordinateur, voirie et sécurité;38;30877753;3,9;99991;52;45883091;3,8;292000;99982;445472;2385288;1450020;25766722;438270
+autre_ia_recherche;Recherche IA, R&D et autres cas;13;8042321;1;80000;17;8724853;0,7;30000;5534450;204800;80000;1967471;95000;130600
+transcription_langue_accessibilite;Voix, transcription et langues;11;4486545;0,6;250000;17;8233555;0,7;0;0;2000000;523769;785380;1177396;0

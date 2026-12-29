@@ -1,0 +1,7 @@
+﻿code_famille;famille_acheteur;coeur_ia_nb_marches;coeur_ia_montant_eur_ht;coeur_ia_part_pct;coeur_ia_mediane_eur_ht;coeur_ia_nb_acheteurs;elargi_nb_marches;elargi_montant_eur_ht;elargi_part_pct;elargi_mediane_eur_ht;agents_ia_nb_marches;agents_ia_montant_eur_ht
+centrales_achat;Centrales d'achat publiques;25;399557500;50,8;15000000;6;27;649657500;53,6;15000000;7;160200000
+operateurs_ep;Opérateurs de l'État et établissements publics;191;206451854;26,2;58500;56;219;322604988;26,6;65800;19;11205444
+etat_ministeres;État et ministères;33;41622865;5,3;99000;13;51;75303083;6,2;210000;0;0
+collectivites;Collectivités territoriales et métropoles;137;43775073;5,6;80000;89;170;60721398;5;88938;33;3835201
+hopitaux_sante;Hôpitaux, CHU et établissements de santé;32;12813145;1,6;121875;22;44;19679117;1,6;105035;2;200000
+universites_recherche;Universités et organismes de recherche;24;83052241;10,5;86900;19;34;84169347;6,9;85537;7;1187504

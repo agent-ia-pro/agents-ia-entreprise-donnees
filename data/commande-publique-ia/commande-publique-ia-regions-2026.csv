@@ -1,0 +1,19 @@
+﻿code_insee;region;coeur_ia_nb_marches;coeur_ia_montant_eur_ht;coeur_ia_hors_centrales_nb;coeur_ia_hors_centrales_eur_ht;elargi_nb_marches;elargi_montant_eur_ht;elargi_hors_centrales_nb;elargi_hors_centrales_eur_ht;agents_ia_nb_marches;agents_ia_montant_eur_ht;nb_acheteurs_publics;premier_acheteur_direct
+11;Île-de-France;250;707494958;229;323294958;300;1070472011;278;436272011;30;171544406;85;Caisse des Depots et Consignations
+84;Auvergne-Rhône-Alpes;29;18468476;25;3110976;39;20328755;34;4871255;4;378900;24;Hospices Civils de Lyon (Siege Administratif)
+93;Provence-Alpes-Côte d'Azur;32;25200985;32;25200985;37;27673224;37;27673224;11;1580750;23;Commune de Nice (Mairie)
+76;Occitanie;18;9316648;18;9316648;24;9696311;24;9696311;2;288300;13;Communauté d'Universités et Établissements de Toulouse
+75;Nouvelle-Aquitaine;29;7801673;29;7801673;37;38797947;37;38797947;4;306074;23;Agence de Services et de Paiement (Siege ASP Limoges)
+52;Pays de la Loire;13;5672124;13;5672124;15;18820457;15;18820457;1;600000;11;Agence de L Environnement et de la Maitrise de L Énergie
+53;Bretagne;14;5872444;14;5872444;18;16417932;18;16417932;2;219561;10;Ministère des Armées - Plate-forme Commissariat Ouest (ACIM)
+32;Hauts-de-France;10;625520;10;625520;16;1387064;16;1387064;1;10600;12;Département du Nord
+44;Grand Est;18;3498320;18;3498320;21;4165320;21;4165320;3;289120;14;Arte G.E.I.E. Association Relative à la Télévision Européenne
+28;Normandie;11;1450942;11;1450942;17;1873827;17;1873827;3;880212;14;Office Public de L Habitat du Département de Seine-Maritime (Habitat 76)
+27;Bourgogne-Franche-Comté;8;1027874;8;1027874;10;1111050;10;1111050;2;123000;8;Hôpital Nord Franche Comte
+24;Centre-Val de Loire;3;355568;3;355568;4;904388;4;904388;2;257500;4;Centre Hospitalier Blois Simone Veil
+94;Corse;0;0;0;0;0;0;0;0;0;0;0;
+01;Guadeloupe;1;59806;1;59806;1;59806;1;59806;1;59806;1;Commune du Gosier (Mairie)
+02;Martinique;3;256770;3;256770;3;256770;3;256770;1;52770;3;Commune de Fort-de-France (Mairie)
+03;Guyane;0;0;0;0;0;0;0;0;0;0;0;
+04;La Réunion;2;58150;2;58150;2;58150;2;58150;1;37150;2;Aéroport de la Réunion Roland Garros
+06;Mayotte;1;112420;1;112420;1;112420;1;112420;0;0;1;Département-Région de Mayotte (Service des Transports Maritimes)
