@@ -1,0 +1,31 @@
+﻿rang;id_entite;deposant_consolide;pays_siege;pays_depot_principal;categorie;controle;filiale_ou_flip_groupe_francais;demandes_ep_inventees_en_france;ml_dl;nlp;vision;agents_raisonnement;note
+1;nokia;Nokia (Technologies & Networks);FI;FI;Industriel;Union européenne (hors France);non;101;95;0;6;9;"Télécoms et réseaux IA ; capte une large part des inventions issues de Bell Labs France (Saclay)."
+2;alphabet;Alphabet (Google, DeepMind, Waymo, X);US;US;Grand groupe technologique hors UE;Hors Union européenne;non;54;49;1;10;1;Géant américain consolidant Google LLC/Inc., DeepMind (UK, 302 brevets), Waymo et X Development.
+3;accenture;Accenture Global Solutions (Irlande);IE;IE;Grand groupe technologique hors UE;Hors Union européenne;non;27;18;0;11;8;Holding IP irlandaise du groupe de conseil Accenture (capte notamment la R&D du centre de Sophia-Antipolis).
+4;naver;Naver (incl. Naver Labs / ex-Xerox Grenoble);KR;KR;Grand groupe technologique hors UE;Hors Union européenne;non;27;21;3;10;5;Géant sud-coréen ayant repris le Xerox Research Centre Europe de Grenoble (Meylan) en 2017.
+5;cisco;Cisco;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;23;23;0;0;3;
+6;tornier_stryker;Stryker / Tornier / Howmedica (USA);US;US;Grand groupe technologique hors UE;Hors Union européenne;non;23;22;0;1;0;Groupe medtech américain (chirurgie orthopédique IA) ayant repris le site grenoblois de Tornier.
+7;xerox;Xerox Corporation;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;21;1;7;15;0;
+8;valeo;Valeo (incl. Comfort, Vision & filiales);FR;DE;Industriel;Contrôle français souverain;oui;21;1;0;21;0;Équipementier automobile ADAS / vision IA (inclut filiale allemande Valeo Schalter und Sensoren GmbH).
+9;interdigital_us;InterDigital US (holdings);US;US;Grand groupe technologique hors UE;Hors Union européenne;non;17;17;0;0;0;
+10;ge;General Electric / GE Healthcare;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;14;9;0;5;0;
+11;stmicro;STMicroelectronics;FR;CH;Industriel;Contrôle français souverain;oui;10;10;0;1;2;"Semi-conducteurs embarqués et IA en périphérie (Edge AI ; inclut Rousset SAS et holding IP suisse International N.V.)."
+12;siemens;Siemens (AG, Healthineers, Mobility);DE;DE;Industriel;Union européenne (hors France);non;8;5;1;2;1;1er déposant industriel européen en IA à l'OEB (automatisation, imagerie médicale Healthineers, mobilité).
+13;ericsson;Ericsson;SE;SE;Industriel;Union européenne (hors France);non;8;8;0;0;2;Réseaux 5G/6G pilotés par IA et apprentissage par renforcement.
+14;raw_se_volvo_truck;Volvo Truck Corporation;SE;SE;Industriel;Union européenne (hors France);non;7;1;0;6;0;
+15;mitsubishi;Mitsubishi Electric;JP;JP;Grand groupe technologique hors UE;Hors Union européenne;non;6;5;0;0;2;
+16;owkin;Owkin (FR + holding Owkin, Inc. US);FR;US;Startup, scale-up ou PME IA;Startup française avec holding IP aux États-Unis;oui;5;2;0;4;0;Licorne franco-américaine d'IA biomédicale : majorité de ses brevets EP déposée via sa maison-mère américaine Owkin, Inc.
+17;hitachi;Hitachi;JP;JP;Grand groupe technologique hors UE;Hors Union européenne;non;4;0;1;3;0;
+18;raw_nl_bd_kiestra_b_v;BD Kiestra B.V.;NL;NL;Industriel;Union européenne (hors France);non;4;0;0;4;0;
+19;basf;BASF;DE;DE;Industriel;Union européenne (hors France);non;3;2;0;1;0;
+20;nxp;NXP Semiconductors;NL;NL;Industriel;Union européenne (hors France);non;3;3;0;0;0;
+21;bayer;Bayer;DE;DE;Industriel;Union européenne (hors France);non;3;2;0;1;0;
+22;raw_ch_societe_des_produits_nestle_s_a;Société des Produits Nestlé S.A.;CH;CH;Grand groupe technologique hors UE;Hors Union européenne;non;3;3;0;3;0;
+23;raw_us_mars_incorporated;Mars Incorporated;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;3;2;0;2;0;
+24;raw_us_viavi_solutions;Viavi Solutions Inc.;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;3;3;0;0;0;
+25;thales;Thales (incl. Thales DIS / Gemalto);FR;US;Industriel;Contrôle français souverain;oui;3;1;0;2;0;Défense, aérospatial, cybersécurité et identité numérique (intègre Gemalto / Thales DIS).
+26;schneider;Schneider Electric;FR;US;Industriel;Contrôle français souverain;oui;3;1;0;1;2;Gestion énergétique industrielle et automatisation IA.
+27;multiverse_computing;Multiverse Computing;ES;ES;Startup, scale-up ou PME IA;Union européenne (hors France);non;3;2;0;0;2;Scale-up espagnole d'IA quantique et de compression de modèles de langage (Saint-Sébastien).
+28;raw_us_wiles_timothy_m;Wiles, Timothy M.;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;3;0;0;3;0;
+29;raw_ch_richemont_international_s_a;Richemont International S.A.;CH;CH;Grand groupe technologique hors UE;Hors Union européenne;non;3;0;0;3;0;
+30;ibm;IBM;US;US;Grand groupe technologique hors UE;Hors Union européenne;non;3;0;0;3;0;

@@ -36,11 +36,31 @@ configs:
   data_files: data/commande-publique-ia/commande-publique-ia-cas-usage-2026.csv
   sep: ";"
   decimal: ","
+- config_name: brevets_ia_evolution
+  data_files: data/brevets-ia-souverainete/brevets-ia-evolution-2015-2026.csv
+  sep: ";"
+  decimal: ","
+- config_name: brevets_ia_pays
+  data_files: data/brevets-ia-souverainete/brevets-ia-pays-2015-2026.csv
+  sep: ";"
+  decimal: ","
+- config_name: brevets_ia_souverainete
+  data_files: data/brevets-ia-souverainete/brevets-ia-souverainete-inventeurs-deposants.csv
+  sep: ";"
+  decimal: ","
+- config_name: brevets_ia_deposants
+  data_files: data/brevets-ia-souverainete/brevets-ia-deposants-consolides-2015-2026.csv
+  sep: ";"
+  decimal: ","
+- config_name: brevets_ia_fuites_france
+  data_files: data/brevets-ia-souverainete/brevets-ia-fuites-france-acteurs.csv
+  sep: ";"
+  decimal: ","
 ---
 
-# Agents IA en entreprise : cas d'usage, sources, adoption et commande publique
+# Agents IA en entreprise : cas d'usage, sources, adoption, commande publique et brevets IA
 
-Quatre jeux de tables en français, tenus par la rédaction d'[Agent IA Pro](https://agent-ia.pro), le magazine de l'IA agentique en entreprise.
+Cinq jeux de tables en français, tenus par la rédaction d'[Agent IA Pro](https://agent-ia.pro), le magazine de l'IA agentique en entreprise.
 
 ## 1. `cas_usage_agents_ia` : 20 cas d'usage d'agents IA
 
@@ -102,6 +122,27 @@ Sept fichiers calculés pour l'[Observatoire de la commande publique IA en Franc
 
 Sources : Données Essentielles de la Commande Publique (DECP) consolidées (`decp.parquet`, DAJ / data.gouv.fr, Licence Ouverte 2.0, 29 décembre 2026), API ouverte du BOAMP v2.1 (DILA, Licence Ouverte 2.0), API Recherche d'Entreprises / base SIRENE (DINUM / Insee, Licence Ouverte 2.0). Les scripts de consolidation, d'enrichissement et de vérification sont dans `scripts/commande-publique-ia/`.
 
+## 5. `brevets-ia-souverainete` : qui dépose vraiment les brevets d'IA en France et en Europe (2015-2026) ?
+
+Huit fichiers calculés pour l'[Observatoire des brevets IA et de la souveraineté technologique (2015-2026)](https://agent-ia.pro/brevets-ia-souverainete). Séparateur point-virgule, virgule décimale, encodage UTF-8 avec BOM.
+
+| Fichier | Lignes | Contenu |
+| --- | --- | --- |
+| `evolution-2015-2026` | 12 | Série annuelle 2015 au 9 sept. 2026 : 57 767 demandes EP IA, quatre sous-domaines (ML/DL, vision, NLP/LLM, agents/raisonnement), délivrances B1, blocs géographiques et 2 059 brevets quantiques purs `G06N10` purgés |
+| `pays-2015-2026` | 23 | 22 pays et UE-27 : volumes fractionnaires et entiers, part mondiale, taux de délivrance B1 matures (2015-2022) et indices de spécialisation RTA |
+| `souverainete-inventeurs-deposants` | 18 | 17 pays et UE-27 : inventé ici contre détenu ici (pays d'inventeur vs pays de déposant), solde net, fuites pures et captations pures |
+| `fuites-france-acteurs` | 30 | 30 premiers groupes étrangers et filiales déposant à l'OEB des brevets IA inventés en France sans codéposant français |
+| `deposants-consolides-2015-2026` | 273 | Registre des principaux déposants consolidés France, Europe et Monde (variantes orthographiques et filiales fusionnées, statut de contrôle, quatre sous-domaines, série 2015-2026) |
+| `france-inpi-tunnel-regions` | 17 | Tunnel d'extension internationale des familles IA françaises déposées à l'INPI (MESR/INPI-PATSTAT 2015+) par catégorie SIRENE et répartition régionale des sièges sociaux |
+| `co-depots-public-prive-france` | 25 | Principaux binômes organismes publics français (CEA, CNRS, INRIA, universités) et partenaires industriels ou étrangers |
+| `ocde-ip5-pct-2015-2024` | 354 | Benchmarks mondiaux OCDE STI (PCT 2015-2024, familles IP5 2015-2022) et intensité IA à l'OEB (2016-2025) |
+
+**Purge quantique, consolidation d'entités et double vérification.** Sur 59 826 demandes EP uniques extraites du point d'accès SPARQL officiel Linked Open EP Data de l'OEB (coupure DOCDB semaine `202638` au 9 septembre 2026, registre RTB B1 au 28 décembre 2026), 2 059 demandes purement quantiques (`G06N10` sans autre classe IA) sont isolées et purgées afin de ne pas gonfler artificiellement les volumes. Les variantes orthographiques et filiales sont consolidées de manière déterministe (ex. 6 variantes pour le CEA, 13 pour le CNRS, 22 pour Thales, 14 pour Idemia/Morpho). Vérification indépendante en Node.js (`scripts/brevets-ia-souverainete/verif.mjs`) : 304 contrôles OK, 0 écart. [Méthode, article 52 CBE et limites](https://agent-ia.pro/brevets-ia-souverainete/methode).
+
+**RGPD par conception.** Aucun nom personnel d'inventeur n'est extrait, stocké ni diffusé ; seul le code pays de résidence des inventeurs est utilisé pour mesurer le bilan de souveraineté.
+
+Sources : OEB Linked Open EP Data (`data.epo.org/linked-data/query`), EPO Technology Dashboard 2025, MESR / INPI-PATSTAT Open Data (`data.enseignementsup-recherche.gouv.fr`, Licence Ouverte 2.0, 15 déc. 2026), OCDE STI Patent Statistics (`DSD_PATENTS@DF_PATENTS_OECDSPECIFIC`), DINUM / Insee SIRENE. Les scripts de consolidation et de vérification sont dans `scripts/brevets-ia-souverainete/`.
+
 ## Licence et citation
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, y compris commerciale, à condition de citer :
@@ -116,10 +157,14 @@ Pour les fichiers `commande-publique-ia` :
 
 > Agent IA Pro, « Observatoire de la commande publique IA en France (2020-2026) », d'après les DECP consolidées (DAJ / data.gouv.fr), le BOAMP (DILA) et SIRENE (Insee), https://agent-ia.pro/commande-publique-ia, décembre 2026.
 
+Pour les fichiers `brevets-ia-souverainete` :
+
+> Agent IA Pro, « Souveraineté IA : qui dépose vraiment les brevets d'intelligence artificielle en France et en Europe (2015-2026) ? », d'après l'OEB (Linked Open EP Data & Dashboard 2025), l'INPI/MESR-PATSTAT, l'OCDE et SIRENE, https://agent-ia.pro/brevets-ia-souverainete, décembre 2026.
+
 Aucune donnée personnelle. Les sources citées restent la propriété de leurs éditeurs : seules leurs références sont reprises.
 
 ## Mise à jour
 
-Reconstruit depuis le magazine par `scripts/construire.mjs`. Version du 29 décembre 2026. Les fichiers `adoption-ia` et `commande-publique-ia` sont mis à jour annuellement.
+Reconstruit depuis le magazine par `scripts/construire.mjs`. Version du 30 décembre 2026. Les fichiers `adoption-ia`, `commande-publique-ia` et `brevets-ia-souverainete` sont mis à jour annuellement.
 
 Contact : redaction@agent-ia.pro

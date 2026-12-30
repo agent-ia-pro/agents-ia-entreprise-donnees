@@ -1,0 +1,26 @@
+﻿rang;organisme_public;partenaire;categorie_partenaire;pays_partenaire;demandes_ep_communes
+1;CEA (Commissariat à l'énergie atomique);Idemia (incl. ex-Morpho / Safran I&S);Industriel;FR;16
+2;CNRS (Centre national de la recherche scientifique);Thales (incl. Thales DIS / Gemalto);Industriel;FR;15
+3;INRIA (Institut national de recherche en numérique);Toyota Motor;Grand groupe technologique hors UE;JP;9
+4;Université Paris-Saclay;Thales (incl. Thales DIS / Gemalto);Industriel;FR;6
+5;INRIA (Institut national de recherche en numérique);Thales (incl. Thales DIS / Gemalto);Industriel;FR;6
+6;École Polytechnique;Dassault Systèmes;Industriel;FR;4
+7;CNRS (Centre national de la recherche scientifique);Atos / Bull;Industriel;FR;4
+8;CNRS (Centre national de la recherche scientifique);Dassault Systèmes;Industriel;FR;3
+9;CNRS (Centre national de la recherche scientifique);TotalEnergies OneTech;Industriel;FR;3
+10;IRT b<>com (Fondation B-COM);Orange;Industriel;FR;3
+11;CNRS (Centre national de la recherche scientifique);bioMérieux;Industriel;FR;3
+12;CNRS (Centre national de la recherche scientifique);Bioaster;Industriel;FR;3
+13;Université Jean Monnet Saint-Étienne;bioMérieux;Industriel;FR;3
+14;Université Jean Monnet Saint-Étienne;Bioaster;Industriel;FR;3
+15;CEA (Commissariat à l'énergie atomique);bioMérieux;Industriel;FR;3
+16;CNRS (Centre national de la recherche scientifique);Consejo Superior De Investigaciones Científicas;Industriel;ES;2
+17;CNRS (Centre national de la recherche scientifique);Yncrea Hauts de France;Industriel;FR;2
+18;Université de Lille;Yncrea Hauts de France;Industriel;FR;2
+19;CEA (Commissariat à l'énergie atomique);Thales (incl. Thales DIS / Gemalto);Industriel;FR;2
+20;CNRS (Centre national de la recherche scientifique);Datakalab;Startup, scale-up ou PME IA;FR;2
+21;Sorbonne Université;Datakalab;Startup, scale-up ou PME IA;FR;2
+22;Grenoble INP (Institut polytechnique de Grenoble);Atos / Bull;Industriel;FR;2
+23;Université Grenoble Alpes;Atos / Bull;Industriel;FR;2
+24;Université Toulouse III - Paul Sabatier;Atos / Bull;Industriel;FR;2
+25;École Polytechnique;TotalEnergies OneTech;Industriel;FR;2

@@ -1,0 +1,355 @@
+﻿indicateur;code_zone;zone;periode;valeur
+OCDE_PCT_IA_inventeur;FRA;France;2015;67
+OCDE_PCT_IA_inventeur;FRA;France;2016;68,2
+OCDE_PCT_IA_inventeur;FRA;France;2017;105,3
+OCDE_PCT_IA_inventeur;FRA;France;2018;164,3
+OCDE_PCT_IA_inventeur;FRA;France;2019;181,8
+OCDE_PCT_IA_inventeur;FRA;France;2020;250,6
+OCDE_PCT_IA_inventeur;FRA;France;2021;221,2
+OCDE_PCT_IA_inventeur;FRA;France;2022;263,9
+OCDE_PCT_IA_inventeur;FRA;France;2023;260,2
+OCDE_PCT_IA_inventeur;FRA;France;2024;280,3
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2015;86,9
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2016;151,4
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2017;229,7
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2018;368,2
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2019;493,4
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2020;555
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2021;520,5
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2022;553,8
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2023;595,3
+OCDE_PCT_IA_inventeur;DEU;Allemagne;2024;628,3
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2015;356,2
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2016;479,5
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2017;699,9
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2018;1070,8
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2019;1236,4
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2020;1505,4
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2021;1401,4
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2022;1648,8
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2023;1673,1
+OCDE_PCT_IA_inventeur;EU27_2020;Union européenne (UE-27);2024;1775,9
+OCDE_PCT_IA_inventeur;USA;États-Unis;2015;1213,7
+OCDE_PCT_IA_inventeur;USA;États-Unis;2016;1777
+OCDE_PCT_IA_inventeur;USA;États-Unis;2017;2595,1
+OCDE_PCT_IA_inventeur;USA;États-Unis;2018;3460,5
+OCDE_PCT_IA_inventeur;USA;États-Unis;2019;3914,6
+OCDE_PCT_IA_inventeur;USA;États-Unis;2020;4265,3
+OCDE_PCT_IA_inventeur;USA;États-Unis;2021;4246,5
+OCDE_PCT_IA_inventeur;USA;États-Unis;2022;4603,3
+OCDE_PCT_IA_inventeur;USA;États-Unis;2023;4955,7
+OCDE_PCT_IA_inventeur;USA;États-Unis;2024;5192,9
+OCDE_PCT_IA_inventeur;CHN;Chine;2015;575,9
+OCDE_PCT_IA_inventeur;CHN;Chine;2016;1228,2
+OCDE_PCT_IA_inventeur;CHN;Chine;2017;2053,3
+OCDE_PCT_IA_inventeur;CHN;Chine;2018;2895,8
+OCDE_PCT_IA_inventeur;CHN;Chine;2019;3763,3
+OCDE_PCT_IA_inventeur;CHN;Chine;2020;4995,5
+OCDE_PCT_IA_inventeur;CHN;Chine;2021;4297,5
+OCDE_PCT_IA_inventeur;CHN;Chine;2022;4282
+OCDE_PCT_IA_inventeur;CHN;Chine;2023;4454,4
+OCDE_PCT_IA_inventeur;CHN;Chine;2024;4913,9
+OCDE_PCT_IA_inventeur;JPN;Japon;2015;719,9
+OCDE_PCT_IA_inventeur;JPN;Japon;2016;917,4
+OCDE_PCT_IA_inventeur;JPN;Japon;2017;1265,6
+OCDE_PCT_IA_inventeur;JPN;Japon;2018;1850,7
+OCDE_PCT_IA_inventeur;JPN;Japon;2019;1887,5
+OCDE_PCT_IA_inventeur;JPN;Japon;2020;1847,9
+OCDE_PCT_IA_inventeur;JPN;Japon;2021;1696,7
+OCDE_PCT_IA_inventeur;JPN;Japon;2022;1651,3
+OCDE_PCT_IA_inventeur;JPN;Japon;2023;1772,2
+OCDE_PCT_IA_inventeur;JPN;Japon;2024;1930,1
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2015;127,5
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2016;274
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2017;438,6
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2018;692,5
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2019;1047,9
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2020;1218,5
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2021;1451,5
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2022;1841,7
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2023;1818
+OCDE_PCT_IA_inventeur;KOR;Corée du Sud;2024;1920,1
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2015;107,4
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2016;144,8
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2017;206,9
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2018;282,6
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2019;272,8
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2020;323,5
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2021;319
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2022;369,6
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2023;393,7
+OCDE_PCT_IA_inventeur;GBR;Royaume-Uni;2024;406,7
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2015;74
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2016;81,2
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2017;130
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2018;188,9
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2019;160,9
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2020;164,9
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2021;144,1
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2022;209,9
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2023;192,7
+OCDE_PCT_IA_inventeur;NLD;Pays-Bas;2024;205,2
+OCDE_PCT_IA_inventeur;SWE;Suède;2015;29,4
+OCDE_PCT_IA_inventeur;SWE;Suède;2016;39,1
+OCDE_PCT_IA_inventeur;SWE;Suède;2017;51,6
+OCDE_PCT_IA_inventeur;SWE;Suède;2018;83,4
+OCDE_PCT_IA_inventeur;SWE;Suède;2019;116,7
+OCDE_PCT_IA_inventeur;SWE;Suède;2020;164,8
+OCDE_PCT_IA_inventeur;SWE;Suède;2021;145
+OCDE_PCT_IA_inventeur;SWE;Suède;2022;216,4
+OCDE_PCT_IA_inventeur;SWE;Suède;2023;186,3
+OCDE_PCT_IA_inventeur;SWE;Suède;2024;205,7
+OCDE_PCT_IA_inventeur;CHE;Suisse;2015;26,7
+OCDE_PCT_IA_inventeur;CHE;Suisse;2016;39,2
+OCDE_PCT_IA_inventeur;CHE;Suisse;2017;46,7
+OCDE_PCT_IA_inventeur;CHE;Suisse;2018;71,1
+OCDE_PCT_IA_inventeur;CHE;Suisse;2019;95,3
+OCDE_PCT_IA_inventeur;CHE;Suisse;2020;107,1
+OCDE_PCT_IA_inventeur;CHE;Suisse;2021;85,2
+OCDE_PCT_IA_inventeur;CHE;Suisse;2022;100,2
+OCDE_PCT_IA_inventeur;CHE;Suisse;2023;98,7
+OCDE_PCT_IA_inventeur;CHE;Suisse;2024;106,9
+OCDE_PCT_IA_inventeur;W;Monde;2015;3445
+OCDE_PCT_IA_inventeur;W;Monde;2016;5312
+OCDE_PCT_IA_inventeur;W;Monde;2017;7881
+OCDE_PCT_IA_inventeur;W;Monde;2018;11296
+OCDE_PCT_IA_inventeur;W;Monde;2019;13297
+OCDE_PCT_IA_inventeur;W;Monde;2020;15703
+OCDE_PCT_IA_inventeur;W;Monde;2021;15002
+OCDE_PCT_IA_inventeur;W;Monde;2022;15911
+OCDE_PCT_IA_inventeur;W;Monde;2023;16830
+OCDE_PCT_IA_inventeur;W;Monde;2024;17972
+OCDE_IP5_IA_inventeur;FRA;France;2015;108,8
+OCDE_IP5_IA_inventeur;FRA;France;2016;113,4
+OCDE_IP5_IA_inventeur;FRA;France;2017;152,5
+OCDE_IP5_IA_inventeur;FRA;France;2018;223,3
+OCDE_IP5_IA_inventeur;FRA;France;2019;262,8
+OCDE_IP5_IA_inventeur;FRA;France;2020;365,7
+OCDE_IP5_IA_inventeur;FRA;France;2021;289,8
+OCDE_IP5_IA_inventeur;FRA;France;2022;251,7
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2015;129,3
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2016;213,8
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2017;357,6
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2018;555,3
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2019;840,4
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2020;953,9
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2021;819,4
+OCDE_IP5_IA_inventeur;DEU;Allemagne;2022;697,6
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2015;442,5
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2016;628,6
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2017;896,1
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2018;1366,6
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2019;1769,4
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2020;2086,1
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2021;1906,4
+OCDE_IP5_IA_inventeur;EU27_2020;Union européenne (UE-27);2022;1567,9
+OCDE_IP5_IA_inventeur;USA;États-Unis;2015;1060,1
+OCDE_IP5_IA_inventeur;USA;États-Unis;2016;1633,4
+OCDE_IP5_IA_inventeur;USA;États-Unis;2017;2248,5
+OCDE_IP5_IA_inventeur;USA;États-Unis;2018;3211,4
+OCDE_IP5_IA_inventeur;USA;États-Unis;2019;3874,9
+OCDE_IP5_IA_inventeur;USA;États-Unis;2020;4179,2
+OCDE_IP5_IA_inventeur;USA;États-Unis;2021;3974,2
+OCDE_IP5_IA_inventeur;USA;États-Unis;2022;2755,9
+OCDE_IP5_IA_inventeur;CHN;Chine;2015;615,6
+OCDE_IP5_IA_inventeur;CHN;Chine;2016;981,8
+OCDE_IP5_IA_inventeur;CHN;Chine;2017;1737,9
+OCDE_IP5_IA_inventeur;CHN;Chine;2018;2169,2
+OCDE_IP5_IA_inventeur;CHN;Chine;2019;2618,6
+OCDE_IP5_IA_inventeur;CHN;Chine;2020;3734,4
+OCDE_IP5_IA_inventeur;CHN;Chine;2021;3463,8
+OCDE_IP5_IA_inventeur;CHN;Chine;2022;2801,6
+OCDE_IP5_IA_inventeur;JPN;Japon;2015;1371,4
+OCDE_IP5_IA_inventeur;JPN;Japon;2016;1736,2
+OCDE_IP5_IA_inventeur;JPN;Japon;2017;2254,4
+OCDE_IP5_IA_inventeur;JPN;Japon;2018;2879,6
+OCDE_IP5_IA_inventeur;JPN;Japon;2019;3116,9
+OCDE_IP5_IA_inventeur;JPN;Japon;2020;2869,3
+OCDE_IP5_IA_inventeur;JPN;Japon;2021;2587
+OCDE_IP5_IA_inventeur;JPN;Japon;2022;2059,3
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2015;350,4
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2016;563,3
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2017;754,5
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2018;1112,6
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2019;2164,9
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2020;1792,9
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2021;2009,7
+OCDE_IP5_IA_inventeur;KOR;Corée du Sud;2022;2023,2
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2015;127,5
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2016;173,4
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2017;273,4
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2018;329,6
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2019;343,5
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2020;382
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2021;401,6
+OCDE_IP5_IA_inventeur;GBR;Royaume-Uni;2022;333
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2015;60
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2016;69,7
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2017;97,6
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2018;164,4
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2019;156,4
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2020;162,9
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2021;168,3
+OCDE_IP5_IA_inventeur;NLD;Pays-Bas;2022;177
+OCDE_IP5_IA_inventeur;SWE;Suède;2015;31,2
+OCDE_IP5_IA_inventeur;SWE;Suède;2016;47,3
+OCDE_IP5_IA_inventeur;SWE;Suède;2017;58,4
+OCDE_IP5_IA_inventeur;SWE;Suède;2018;82,3
+OCDE_IP5_IA_inventeur;SWE;Suède;2019;132,1
+OCDE_IP5_IA_inventeur;SWE;Suède;2020;161,8
+OCDE_IP5_IA_inventeur;SWE;Suède;2021;163,4
+OCDE_IP5_IA_inventeur;SWE;Suède;2022;115,6
+OCDE_IP5_IA_inventeur;CHE;Suisse;2015;33,3
+OCDE_IP5_IA_inventeur;CHE;Suisse;2016;51,1
+OCDE_IP5_IA_inventeur;CHE;Suisse;2017;60,8
+OCDE_IP5_IA_inventeur;CHE;Suisse;2018;79,6
+OCDE_IP5_IA_inventeur;CHE;Suisse;2019;122,9
+OCDE_IP5_IA_inventeur;CHE;Suisse;2020;135,2
+OCDE_IP5_IA_inventeur;CHE;Suisse;2021;120,5
+OCDE_IP5_IA_inventeur;CHE;Suisse;2022;96,4
+OCDE_IP5_IA_inventeur;W;Monde;2015;4494
+OCDE_IP5_IA_inventeur;W;Monde;2016;6430
+OCDE_IP5_IA_inventeur;W;Monde;2017;9180
+OCDE_IP5_IA_inventeur;W;Monde;2018;12612
+OCDE_IP5_IA_inventeur;W;Monde;2019;15611
+OCDE_IP5_IA_inventeur;W;Monde;2020;17196
+OCDE_IP5_IA_inventeur;W;Monde;2021;16444
+OCDE_IP5_IA_inventeur;W;Monde;2022;13116
+OCDE_IP5_IA_deposant;FRA;France;2015;97,1
+OCDE_IP5_IA_deposant;FRA;France;2016;107,9
+OCDE_IP5_IA_deposant;FRA;France;2017;132,6
+OCDE_IP5_IA_deposant;FRA;France;2018;207,9
+OCDE_IP5_IA_deposant;FRA;France;2019;240,2
+OCDE_IP5_IA_deposant;FRA;France;2020;330,6
+OCDE_IP5_IA_deposant;FRA;France;2021;267,5
+OCDE_IP5_IA_deposant;FRA;France;2022;215,5
+OCDE_IP5_IA_deposant;DEU;Allemagne;2015;128,7
+OCDE_IP5_IA_deposant;DEU;Allemagne;2016;227,2
+OCDE_IP5_IA_deposant;DEU;Allemagne;2017;375,8
+OCDE_IP5_IA_deposant;DEU;Allemagne;2018;580
+OCDE_IP5_IA_deposant;DEU;Allemagne;2019;812,2
+OCDE_IP5_IA_deposant;DEU;Allemagne;2020;948
+OCDE_IP5_IA_deposant;DEU;Allemagne;2021;828,8
+OCDE_IP5_IA_deposant;DEU;Allemagne;2022;736
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2015;443,6
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2016;654,9
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2017;983,5
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2018;1477,8
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2019;1769,3
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2020;2092,9
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2021;1902,5
+OCDE_IP5_IA_deposant;EU27_2020;Union européenne (UE-27);2022;1560,5
+OCDE_IP5_IA_deposant;USA;États-Unis;2015;1115,6
+OCDE_IP5_IA_deposant;USA;États-Unis;2016;1681,3
+OCDE_IP5_IA_deposant;USA;États-Unis;2017;2405,8
+OCDE_IP5_IA_deposant;USA;États-Unis;2018;3302,4
+OCDE_IP5_IA_deposant;USA;États-Unis;2019;4126,3
+OCDE_IP5_IA_deposant;USA;États-Unis;2020;4548,9
+OCDE_IP5_IA_deposant;USA;États-Unis;2021;4391
+OCDE_IP5_IA_deposant;USA;États-Unis;2022;3078
+OCDE_IP5_IA_deposant;CHN;Chine;2015;540,8
+OCDE_IP5_IA_deposant;CHN;Chine;2016;874,5
+OCDE_IP5_IA_deposant;CHN;Chine;2017;1578
+OCDE_IP5_IA_deposant;CHN;Chine;2018;1957,4
+OCDE_IP5_IA_deposant;CHN;Chine;2019;2506,7
+OCDE_IP5_IA_deposant;CHN;Chine;2020;3590,8
+OCDE_IP5_IA_deposant;CHN;Chine;2021;3320,1
+OCDE_IP5_IA_deposant;CHN;Chine;2022;2696,5
+OCDE_IP5_IA_deposant;JPN;Japon;2015;1432,8
+OCDE_IP5_IA_deposant;JPN;Japon;2016;1825,5
+OCDE_IP5_IA_deposant;JPN;Japon;2017;2319,1
+OCDE_IP5_IA_deposant;JPN;Japon;2018;3008,4
+OCDE_IP5_IA_deposant;JPN;Japon;2019;3276,9
+OCDE_IP5_IA_deposant;JPN;Japon;2020;3031,2
+OCDE_IP5_IA_deposant;JPN;Japon;2021;2765
+OCDE_IP5_IA_deposant;JPN;Japon;2022;2189,8
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2015;400,9
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2016;628,9
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2017;822,5
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2018;1227,1
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2019;2332,2
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2020;1970
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2021;2180,2
+OCDE_IP5_IA_deposant;KOR;Corée du Sud;2022;2195,2
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2015;97,8
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2016;126,1
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2017;205,4
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2018;273,7
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2019;254,5
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2020;268,3
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2021;275,7
+OCDE_IP5_IA_deposant;GBR;Royaume-Uni;2022;245,8
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2015;71,8
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2016;88,8
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2017;134,4
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2018;230,9
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2019;197
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2020;195,2
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2021;177,8
+OCDE_IP5_IA_deposant;NLD;Pays-Bas;2022;173,9
+OCDE_IP5_IA_deposant;SWE;Suède;2015;30,5
+OCDE_IP5_IA_deposant;SWE;Suède;2016;58,5
+OCDE_IP5_IA_deposant;SWE;Suède;2017;88
+OCDE_IP5_IA_deposant;SWE;Suède;2018;102,8
+OCDE_IP5_IA_deposant;SWE;Suède;2019;165,3
+OCDE_IP5_IA_deposant;SWE;Suède;2020;198,7
+OCDE_IP5_IA_deposant;SWE;Suède;2021;223,2
+OCDE_IP5_IA_deposant;SWE;Suède;2022;133,7
+OCDE_IP5_IA_deposant;CHE;Suisse;2015;31,7
+OCDE_IP5_IA_deposant;CHE;Suisse;2016;47,9
+OCDE_IP5_IA_deposant;CHE;Suisse;2017;46,3
+OCDE_IP5_IA_deposant;CHE;Suisse;2018;67,6
+OCDE_IP5_IA_deposant;CHE;Suisse;2019;147,3
+OCDE_IP5_IA_deposant;CHE;Suisse;2020;162,2
+OCDE_IP5_IA_deposant;CHE;Suisse;2021;160,7
+OCDE_IP5_IA_deposant;CHE;Suisse;2022;133,2
+OCDE_IP5_IA_deposant;W;Monde;2015;4494
+OCDE_IP5_IA_deposant;W;Monde;2016;6430
+OCDE_IP5_IA_deposant;W;Monde;2017;9180
+OCDE_IP5_IA_deposant;W;Monde;2018;12612
+OCDE_IP5_IA_deposant;W;Monde;2019;15611
+OCDE_IP5_IA_deposant;W;Monde;2020;17196
+OCDE_IP5_IA_deposant;W;Monde;2021;16444
+OCDE_IP5_IA_deposant;W;Monde;2022;13116
+OEB_intensite_IA_2025_pct;US;États-Unis;2025;5,3
+OEB_intensite_IA_2016_2025_pct;US;États-Unis;2016-2025;3,7
+OEB_total_demandes_tous_domaines_2025;US;États-Unis;2025;47008
+OEB_intensite_IA_2025_pct;KR;Corée du Sud;2025;5,01
+OEB_intensite_IA_2016_2025_pct;KR;Corée du Sud;2016-2025;3,86
+OEB_total_demandes_tous_domaines_2025;KR;Corée du Sud;2025;14355
+OEB_intensite_IA_2025_pct;GB;Royaume-Uni;2025;4,68
+OEB_intensite_IA_2016_2025_pct;GB;Royaume-Uni;2016-2025;2,81
+OEB_total_demandes_tous_domaines_2025;GB;Royaume-Uni;2025;5875
+OEB_intensite_IA_2025_pct;SE;Suède;2025;4,01
+OEB_intensite_IA_2016_2025_pct;SE;Suède;2016-2025;2,88
+OEB_total_demandes_tous_domaines_2025;SE;Suède;2025;4724
+OEB_intensite_IA_2025_pct;CN;Chine;2025;3,98
+OEB_intensite_IA_2016_2025_pct;CN;Chine;2016-2025;4,2
+OEB_total_demandes_tous_domaines_2025;CN;Chine;2025;22031
+OEB_intensite_IA_2025_pct;JP;Japon;2025;3,6
+OEB_intensite_IA_2016_2025_pct;JP;Japon;2016-2025;2,73
+OEB_total_demandes_tous_domaines_2025;JP;Japon;2025;21304
+OEB_intensite_IA_2025_pct;DE;Allemagne;2025;2,99
+OEB_intensite_IA_2016_2025_pct;DE;Allemagne;2016-2025;1,72
+OEB_total_demandes_tous_domaines_2025;DE;Allemagne;2025;24476
+OEB_intensite_IA_2025_pct;FR;France;2025;2,93
+OEB_intensite_IA_2016_2025_pct;FR;France;2016-2025;1,95
+OEB_total_demandes_tous_domaines_2025;FR;France;2025;10932
+OEB_intensite_IA_2025_pct;FI;Finlande;2025;2,86
+OEB_intensite_IA_2016_2025_pct;FI;Finlande;2016-2025;2,85
+OEB_total_demandes_tous_domaines_2025;FI;Finlande;2025;3457
+OEB_intensite_IA_2025_pct;NL;Pays-Bas;2025;2,47
+OEB_intensite_IA_2016_2025_pct;NL;Pays-Bas;2016-2025;1,82
+OEB_total_demandes_tous_domaines_2025;NL;Pays-Bas;2025;7006
+OEB_intensite_IA_2025_pct;CH;Suisse;2025;1,89
+OEB_intensite_IA_2016_2025_pct;CH;Suisse;2016-2025;0,99
+OEB_total_demandes_tous_domaines_2025;CH;Suisse;2025;9914
+OEB_intensite_IA_2025_pct;ES;Espagne;2025;1,88
+OEB_intensite_IA_2016_2025_pct;ES;Espagne;2016-2025;1,1
+OEB_total_demandes_tous_domaines_2025;ES;Espagne;2025;2255
+OEB_intensite_IA_2025_pct;BE;Belgique;2025;1,16
+OEB_intensite_IA_2016_2025_pct;BE;Belgique;2016-2025;0,96
+OEB_total_demandes_tous_domaines_2025;BE;Belgique;2025;2548
+OEB_intensite_IA_2025_pct;IT;Italie;2025;1,12
+OEB_intensite_IA_2016_2025_pct;IT;Italie;2016-2025;0,61
+OEB_total_demandes_tous_domaines_2025;IT;Italie;2025;4767

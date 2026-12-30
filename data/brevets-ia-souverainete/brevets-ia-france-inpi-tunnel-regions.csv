@@ -1,0 +1,18 @@
+﻿type_table;code;libelle;nb_familles_docdb_ia;fr_seul_sans_extension;part_fr_seul_ou_region_pct;avec_extension_oeb_ep;part_oeb_pct;avec_extension_pct_wo;part_pct_wo_pct;avec_extension_uspto_us;part_uspto_pct
+tunnel_categorie_sirene;ge;Grandes entreprises (GE);1268;406;32;695;54,8;480;37,9;615;48,5
+tunnel_categorie_sirene;public;Recherche publique et administrations;439;54;12,3;340;77,4;219;49,9;284;64,7
+tunnel_categorie_sirene;pme_startup;PME et startups;237;23;9,7;173;73;188;79,3;167;70,5
+tunnel_categorie_sirene;non_identifie;Sans SIREN ou non classé SIRENE;350;152;43,4;132;37,7;138;39,4;98;28
+tunnel_categorie_sirene;eti;Entreprises de taille intermédiaire (ETI);117;19;16,2;87;74,4;67;57,3;70;59,8
+region_siege_sirene;11;Île-de-France;2773;;79,5;;;;;;
+region_siege_sirene;53;Bretagne;162;;4,6;;;;;;
+region_siege_sirene;93;Provence-Alpes-Côte d'Azur;157;;4,5;;;;;;
+region_siege_sirene;76;Occitanie;126;;3,6;;;;;;
+region_siege_sirene;84;Auvergne-Rhône-Alpes;116;;3,3;;;;;;
+region_siege_sirene;52;Pays de la Loire;51;;1,5;;;;;;
+region_siege_sirene;75;Nouvelle-Aquitaine;34;;1;;;;;;
+region_siege_sirene;44;Grand Est;29;;0,8;;;;;;
+region_siege_sirene;32;Hauts-de-France;19;;0,5;;;;;;
+region_siege_sirene;24;Centre-Val de Loire;9;;0,3;;;;;;
+region_siege_sirene;28;Normandie;9;;0,3;;;;;;
+region_siege_sirene;27;Bourgogne-Franche-Comté;5;;0,1;;;;;;

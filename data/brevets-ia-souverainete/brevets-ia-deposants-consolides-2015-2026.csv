@@ -1,0 +1,274 @@
+﻿rang_registre;id_entite;deposant_consolide;pays_siege;categorie;statut_controle;total_demandes_ia_oeb;brevets_delivres_b1;taux_b1_global_pct;taux_b1_matures_2015_2022_pct;dynamique_2024_2026;co_depots;avec_inventeur_fr;avec_deposant_fr;ml_dl;nlp;vision;agents_raisonnement;y_2015;y_2016;y_2017;y_2018;y_2019;y_2020;y_2021;y_2022;y_2023;y_2024;y_2025;y_2026;note
+1;samsung;Samsung (Electronics, Display, SDS);KR;Grand groupe technologique hors UE;Hors Union européenne;2593;1011;39;58,3;984;87;0;0;1282;333;1345;115;48;81;74;146;177;290;308;247;238;329;364;291;1er déposant mondial de brevets IA à l'OEB (vision, semi-conducteurs IA, terminaux).
+2;alphabet;Alphabet (Google, DeepMind, Waymo, X);US;Grand groupe technologique hors UE;Hors Union européenne;2384;993;41,7;59,6;789;3;54;0;1557;459;628;130;45;65;59;134;198;269;212;311;302;293;298;198;Géant américain consolidant Google LLC/Inc., DeepMind (UK, 302 brevets), Waymo et X Development.
+3;microsoft;Microsoft;US;Grand groupe technologique hors UE;Hors Union européenne;2130;620;29,1;39,8;685;0;0;0;1114;763;475;272;65;132;127;126;157;174;249;222;193;205;266;214;Leader américain en NLP/LLM, ML système et agents logiciels.
+4;huawei;Huawei (Technologies & Cloud);CN;Grand groupe technologique hors UE;Hors Union européenne;1735;443;25,5;52,8;801;34;0;0;1124;162;669;165;15;18;33;25;45;100;121;213;364;291;278;232;1er déposant chinois en Europe (réseaux IA, vision, modèles fondationnels, cloud).
+5;siemens;Siemens (AG, Healthineers, Mobility);DE;Industriel;Union européenne (hors France);1424;352;24,7;37,5;530;36;10;3;977;83;404;253;16;21;42;67;101;161;136;160;190;183;203;144;1er déposant industriel européen en IA à l'OEB (automatisation, imagerie médicale Healthineers, mobilité).
+6;fujitsu;Fujitsu;JP;Grand groupe technologique hors UE;Hors Union européenne;1019;212;20,8;30;306;27;0;0;454;88;406;292;50;41;53;59;30;100;96;107;177;106;110;90;
+7;qualcomm;Qualcomm;US;Grand groupe technologique hors UE;Hors Union européenne;997;209;21;36,4;509;0;1;0;642;25;405;50;41;72;74;49;27;20;21;48;136;169;173;167;
+8;sony;Sony (Group, Interactive, Semiconductor);JP;Grand groupe technologique hors UE;Hors Union européenne;903;258;28,6;41,8;279;11;0;0;374;51;570;43;30;39;41;42;77;85;108;99;103;125;92;62;
+9;baidu;Baidu (Netcom, Online, Baidu USA);CN;Grand groupe technologique hors UE;Hors Union européenne;817;183;22,4;24,9;35;1;0;0;461;185;429;91;4;9;11;15;36;76;328;183;120;8;17;10;
+10;bosch;Robert Bosch;DE;Industriel;Union européenne (hors France);746;261;35;58,2;295;72;1;1;469;21;350;108;8;18;12;20;25;89;140;73;66;54;137;104;2e déposant allemand et industriel européen majeur (ADAS, industrie 4.0, capteurs IA).
+11;philips;Koninklijke Philips;NL;Industriel;Union européenne (hors France);705;174;24,7;33,3;224;8;2;0;388;32;308;39;11;20;14;36;57;80;88;84;91;95;87;42;Leader néerlandais de l'IA médicale et de l'imagerie clinique.
+12;intel;Intel;US;Grand groupe technologique hors UE;Hors Union européenne;677;223;32,9;40,9;147;2;1;0;493;10;217;60;29;30;43;90;33;76;73;96;60;57;55;35;
+13;tencent;Tencent (Shenzhen & America);CN;Grand groupe technologique hors UE;Hors Union européenne;621;286;46,1;61,3;162;5;1;1;368;34;392;26;8;0;4;18;27;47;96;180;79;72;57;33;
+14;ericsson;Ericsson;SE;Industriel;Union européenne (hors France);549;89;16,2;34,2;281;3;8;0;472;11;66;98;1;3;4;6;7;18;32;81;116;120;90;71;Réseaux 5G/6G pilotés par IA et apprentissage par renforcement.
+15;tcs;Tata Consultancy Services (TCS);IN;Grand groupe technologique hors UE;Hors Union européenne;542;239;44,1;53,4;225;2;0;0;361;87;161;89;16;13;17;17;19;45;42;80;68;81;90;54;
+16;nokia;Nokia (Technologies & Networks);FI;Industriel;Union européenne (hors France);509;118;23,2;40,4;206;2;102;2;401;12;124;37;14;18;19;15;32;33;62;47;63;94;73;39;"Télécoms et réseaux IA ; capte une large part des inventions issues de Bell Labs France (Saclay)."
+17;lg;LG (Electronics, Energy, AI Research);KR;Grand groupe technologique hors UE;Hors Union européenne;509;179;35,2;65,6;257;6;0;0;269;29;233;34;22;25;19;25;40;26;24;40;31;54;119;84;
+18;nec;NEC Corporation;JP;Grand groupe technologique hors UE;Hors Union européenne;382;80;20,9;28,6;103;20;0;0;76;4;308;24;15;17;16;15;13;36;42;63;62;56;34;13;
+19;oppo;OPPO Mobile;CN;Grand groupe technologique hors UE;Hors Union européenne;356;133;37,4;48,9;65;7;0;0;111;10;250;12;0;0;20;36;72;68;24;48;23;26;22;17;
+20;hitachi;Hitachi;JP;Grand groupe technologique hors UE;Hors Union européenne;354;140;39,5;56,7;118;6;5;1;144;16;206;40;13;18;17;28;25;34;33;35;33;44;54;20;
+21;panasonic;Panasonic;JP;Grand groupe technologique hors UE;Hors Union européenne;334;113;33,8;42,9;78;2;0;0;95;19;259;11;20;19;29;31;40;37;30;20;30;33;29;16;
+22;xiaomi;Xiaomi;CN;Grand groupe technologique hors UE;Hors Union européenne;322;138;42,9;46,8;37;1;1;0;88;53;208;8;18;21;71;22;27;10;66;30;20;13;16;8;
+23;toyota;Toyota Motor;JP;Grand groupe technologique hors UE;Hors Union européenne;319;139;43,6;60;128;107;11;10;96;9;237;9;16;18;12;12;18;23;34;32;26;39;57;32;
+24;apple;Apple;US;Grand groupe technologique hors UE;Hors Union européenne;294;121;41,2;57,5;107;1;0;0;51;82;175;9;4;8;4;17;26;32;25;37;34;28;47;32;
+25;snap;Snap Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;287;70;24,4;55,3;189;0;2;0;82;30;208;4;0;0;2;0;6;6;13;11;60;53;77;59;
+26;fujifilm;FUJIFILM;JP;Grand groupe technologique hors UE;Hors Union européenne;283;98;34,6;50,3;82;0;0;0;64;18;213;13;3;2;5;8;9;16;49;51;58;40;31;11;
+27;continental;Continental (Automotive, Autonomous Mobility, Temic);DE;Industriel;Union européenne (hors France);274;113;41,2;52,3;69;17;4;2;55;5;223;9;10;13;22;34;25;17;30;23;31;40;29;0;Équipementier automobile allemand (consolide Continental Automotive, Autonomous Mobility et Conti Temic).
+28;meta;Meta Platforms (incl. Facebook);US;Grand groupe technologique hors UE;Hors Union européenne;258;46;17,8;21,9;70;0;0;0;120;38;148;28;3;6;4;14;12;16;46;59;28;36;21;13;
+29;cea;CEA (Commissariat à l'énergie atomique);FR;Recherche publique et universités;Contrôle français souverain;240;115;47,9;57,7;54;56;240;240;138;0;98;31;4;5;15;22;24;18;23;38;37;22;21;11;1er organisme public européen en brevets IA à l'OEB (CEA-Leti, CEA-List).
+30;aptiv;Aptiv Technologies (Barbade / conduite autonome);BB;Grand groupe technologique hors UE;Hors Union européenne;239;98;41;54,1;67;0;0;0;62;0;200;2;0;0;0;0;23;24;22;53;50;39;20;8;Équipementier conduite autonome (ex-Delphi), propriété intellectuelle domiciliée à la Barbade.
+31;thales;Thales (incl. Thales DIS / Gemalto);FR;Industriel;Contrôle français souverain;232;57;24,6;39,4;103;26;198;207;109;8;125;23;3;8;2;11;7;24;20;29;25;28;41;34;Défense, aérospatial, cybersécurité et identité numérique (intègre Gemalto / Thales DIS).
+32;canon;Canon;JP;Grand groupe technologique hors UE;Hors Union européenne;228;97;42,5;59;68;3;2;0;50;6;191;1;7;13;15;20;15;26;21;17;26;29;25;14;
+33;toshiba;Toshiba;JP;Grand groupe technologique hors UE;Hors Union européenne;226;71;31,4;37,5;40;2;3;3;44;6;170;21;21;24;19;35;22;21;11;15;18;16;19;5;
+34;interdigital_fr;InterDigital France (ex-Thomson Licensing);FR;Industriel;Filiale en France de groupe étranger;218;11;5;7,1;75;2;174;217;109;11;96;10;19;37;38;16;9;0;2;5;17;6;30;39;Portefeuille déposé depuis la France par les filiales d'InterDigital (USA) après le rachat de la division brevets de Technicolor/Thomson Licensing en 2018.
+35;omron;OMRON;JP;Grand groupe technologique hors UE;Hors Union européenne;215;87;40,5;49,4;31;6;0;0;101;7;137;14;28;10;7;11;30;9;35;26;28;15;11;5;
+36;ricoh;Ricoh;JP;Grand groupe technologique hors UE;Hors Union européenne;210;77;36,7;42,5;25;0;0;0;25;26;168;6;27;33;26;28;25;10;10;15;11;11;9;5;
+37;volkswagen;Volkswagen;DE;Industriel;Union européenne (hors France);202;99;49;64,4;51;23;0;0;82;6;122;15;2;1;3;8;15;20;22;47;33;29;13;9;
+38;accenture;Accenture Global Solutions (Irlande);IE;Grand groupe technologique hors UE;Hors Union européenne;200;121;60,5;65,2;16;1;27;0;128;29;61;49;4;12;11;28;27;28;31;20;23;5;7;4;Holding IP irlandaise du groupe de conseil Accenture (capte notamment la R&D du centre de Sophia-Antipolis).
+39;mitsubishi;Mitsubishi Electric;JP;Grand groupe technologique hors UE;Hors Union européenne;195;105;53,8;71,3;83;1;7;1;136;10;60;41;0;3;4;10;11;15;18;26;25;40;23;20;
+40;idemia;Idemia (incl. ex-Morpho / Safran I&S);FR;Industriel;Contrôle français souverain;194;134;69,1;80,8;39;17;181;182;25;0;187;0;18;16;14;25;23;27;11;12;9;14;12;13;Leader mondial de la biométrie et de la vision IA (consolide Idemia, Morpho et ex-Safran Identity & Security).
+41;alibaba;Alibaba (holdings Îles Caïmans & Chine);KY;Grand groupe technologique hors UE;Hors Union européenne;193;68;35,2;40,9;24;0;0;0;81;44;80;18;6;7;11;18;36;69;9;3;10;4;12;8;Portefeuille IP européen déposé majoritairement via sa holding domiciliée aux Îles Caïmans (KY).
+42;goodix;Shenzhen Goodix Technology;CN;Grand groupe technologique hors UE;Hors Union européenne;187;126;67,4;70,3;9;0;0;0;0;0;187;0;0;0;11;34;45;46;31;8;3;1;2;6;
+43;bytedance;ByteDance (incl. Beijing Zitiao);CN;Grand groupe technologique hors UE;Hors Union européenne;181;38;21;43,5;114;6;0;0;42;84;69;5;0;0;0;0;0;0;2;21;44;34;54;26;
+44;slb_fr;Schlumberger (Services Pétroliers SLB France);FR;Industriel;Filiale en France de groupe étranger;172;52;30,2;65,4;92;141;20;170;144;7;29;40;0;1;1;4;7;8;8;23;28;40;34;18;Entité R&D domiciliée en France du groupe multinational SLB (ex-Schlumberger, siège opérationnel USA/Curaçao) : IA géophysique et sous-sol.
+45;intuit;Intuit;US;Grand groupe technologique hors UE;Hors Union européenne;167;31;18,6;29,3;51;0;0;0;99;69;36;42;2;5;2;3;17;19;29;15;24;13;21;17;
+46;fingerprint_cards;Fingerprint Cards;SE;Industriel;Union européenne (hors France);164;67;40,9;48,5;11;0;0;0;1;0;164;0;0;5;15;21;27;32;17;15;21;5;5;1;
+47;boeing;Boeing;US;Grand groupe technologique hors UE;Hors Union européenne;160;71;44,4;67,4;62;2;0;0;80;7;85;17;3;9;4;5;13;14;16;22;12;15;35;12;
+48;ge;General Electric / GE Healthcare;US;Grand groupe technologique hors UE;Hors Union européenne;156;54;34,6;44,5;38;10;14;0;105;8;50;24;13;3;7;18;17;29;14;9;8;15;16;7;
+49;honeywell;Honeywell;US;Grand groupe technologique hors UE;Hors Union européenne;154;53;34,4;51,4;67;0;0;2;53;15;84;19;11;2;7;10;7;7;10;16;17;20;29;18;
+50;stradvision;StradVision;KR;Grand groupe technologique hors UE;Hors Union européenne;153;130;85;86,7;3;0;0;0;128;0;137;4;0;0;2;0;14;120;11;3;0;0;2;1;
+51;hp;HP (Hewlett-Packard);US;Grand groupe technologique hors UE;Hors Union européenne;148;36;24,3;28;14;9;1;0;57;27;73;9;15;16;15;10;15;19;21;14;9;7;4;3;
+52;cambricon;Cambricon;CN;Grand groupe technologique hors UE;Hors Union européenne;148;88;59,5;63,4;8;0;0;0;148;1;5;8;0;0;0;3;26;65;13;27;6;2;2;4;
+53;raw_jp_nissan_motor;Nissan Motor Co., Ltd.;JP;Grand groupe technologique hors UE;Hors Union européenne;147;112;76,2;85;20;43;8;37;5;2;141;0;20;3;11;27;9;20;15;15;7;8;11;1;
+54;boe_tech;BOE Technology;CN;Grand groupe technologique hors UE;Hors Union européenne;146;72;49,3;51,5;9;37;0;0;33;14;119;9;0;2;6;9;15;41;30;27;7;3;5;1;
+55;vivo;Vivo Mobile;CN;Grand groupe technologique hors UE;Hors Union européenne;140;37;26,4;75,7;79;0;0;0;62;20;62;13;0;0;0;0;0;11;10;16;24;37;34;8;
+56;geoquest;GeoQuest Systems (SLB Pays-Bas);NL;Grand groupe technologique hors UE;Hors Union européenne;140;45;32,1;71,8;76;140;13;140;119;7;22;31;0;0;0;2;7;4;7;19;25;34;26;16;
+57;abb;ABB;CH;Industriel;Hors Union européenne;138;34;24,6;50;70;2;0;0;104;5;35;38;0;0;4;3;0;14;8;19;20;13;37;20;
+58;magic_leap;Magic Leap;US;Grand groupe technologique hors UE;Hors Union européenne;138;80;58;63,9;17;3;0;0;31;6;129;1;0;0;1;10;23;22;22;19;24;11;3;3;
+59;fraunhofer;Fraunhofer-Gesellschaft;DE;Recherche publique et universités;Union européenne (hors France);138;37;26,8;49;67;28;0;0;99;1;44;6;3;6;1;3;4;10;6;18;20;16;34;17;Principal réseau de recherche appliquée allemand (2e organisme public européen derrière le CEA).
+60;sap;SAP SE;DE;Industriel;Union européenne (hors France);137;37;27;42,4;57;2;0;0;100;34;25;35;1;1;4;7;8;15;16;14;14;8;29;20;Logiciels d'entreprise, NLP métier et agents ERP.
+61;oracle;Oracle;US;Grand groupe technologique hors UE;Hors Union européenne;136;42;30,9;42,3;46;0;0;0;97;46;10;29;1;0;4;4;12;13;18;19;19;11;15;20;
+62;valeo;Valeo (incl. Comfort, Vision & filiales);FR;Industriel;Contrôle français souverain;132;60;45,5;64,1;43;2;80;62;15;0;123;1;1;5;6;12;14;13;9;18;11;13;14;16;Équipementier automobile ADAS / vision IA (inclut filiale allemande Valeo Schalter und Sensoren GmbH).
+63;bmw;BMW (Bayerische Motoren Werke);DE;Industriel;Union européenne (hors France);132;66;50;58,6;30;4;1;0;41;3;92;7;4;4;6;6;15;18;22;12;15;8;14;8;
+64;zte;ZTE Corporation;CN;Grand groupe technologique hors UE;Hors Union européenne;130;23;17,7;31,2;62;1;0;0;81;6;48;13;9;4;6;1;4;1;5;18;20;23;27;12;
+65;3m;3M Innovative Properties;US;Grand groupe technologique hors UE;Hors Union européenne;130;31;23,8;26,4;25;0;0;0;48;14;76;23;3;12;8;5;7;13;23;16;18;8;11;6;
+66;ibm;IBM;US;Grand groupe technologique hors UE;Hors Union européenne;129;43;33,3;56,8;71;4;3;0;102;6;14;24;1;2;0;0;2;7;14;18;14;28;12;31;
+67;mobileye;Mobileye Vision Technologies;IL;Grand groupe technologique hors UE;Hors Union européenne;122;64;52,5;65;26;3;0;0;10;0;121;3;2;4;6;8;12;20;21;7;16;17;7;2;
+68;visa;Visa;US;Grand groupe technologique hors UE;Hors Union européenne;120;20;16,7;41,5;68;0;1;0;99;10;22;25;0;0;0;2;6;16;8;9;11;13;36;19;
+69;cnrs;CNRS (Centre national de la recherche scientifique);FR;Recherche publique et universités;Contrôle français souverain;118;38;32,2;50,9;42;118;118;118;75;2;41;13;2;4;4;12;6;4;11;10;23;14;19;9;Premier opérateur de recherche fondamentale, fortement co-déposant avec les universités et industriels.
+70;imagination;Imagination Technologies;GB;Industriel;Hors Union européenne;108;41;38;72,9;44;0;0;0;102;0;6;0;0;1;2;1;14;4;9;17;16;26;16;2;
+71;capital_one;Capital One;US;Grand groupe technologique hors UE;Hors Union européenne;106;16;15,1;27,8;56;0;0;0;81;18;28;17;0;0;0;4;9;10;4;9;14;11;18;27;
+72;bt;British Telecom (BT);GB;Industriel;Hors Union européenne;106;28;26,4;50;54;1;0;0;79;4;13;30;2;1;3;8;3;20;6;7;2;15;22;17;
+73;raw_us_silicon_storage_technology;SILICON STORAGE TECHNOLOGY, INC.;US;Grand groupe technologique hors UE;Hors Union européenne;99;62;62,6;90,3;47;1;0;0;99;0;0;0;0;0;0;0;1;2;19;9;21;17;23;7;
+74;here;HERE Global;NL;Industriel;Union européenne (hors France);97;44;45,4;48,8;7;1;2;0;26;1;80;2;4;4;5;4;7;39;8;9;10;2;1;4;
+75;axis;Axis Communications;SE;Industriel;Union européenne (hors France);96;68;70,8;68,1;31;0;0;0;22;0;92;0;1;3;4;9;8;5;7;10;18;13;13;5;
+76;hikvision;Hikvision;CN;Grand groupe technologique hors UE;Hors Union européenne;95;46;48,4;65,6;21;0;0;0;39;1;66;3;3;1;2;7;11;20;9;11;10;9;5;7;
+77;raw_us_hrl_laboratories;HRL Laboratories, LLC;US;Grand groupe technologique hors UE;Hors Union européenne;94;22;23,4;24,4;2;3;0;0;75;0;43;18;3;3;4;5;10;22;22;17;6;2;0;0;
+78;bundesdruckerei;Bundesdruckerei;DE;Industriel;Union européenne (hors France);94;51;54,3;70,8;25;5;0;0;12;4;83;2;5;8;4;9;9;11;8;11;4;3;11;11;
+79;interdigital_us;InterDigital US (holdings);US;Grand groupe technologique hors UE;Hors Union européenne;93;4;4,3;14,3;76;1;17;0;90;0;5;2;0;1;0;0;1;5;1;6;3;10;24;42;
+80;dassault_systemes;Dassault Systèmes;FR;Industriel;Contrôle français souverain;93;40;43;63;33;4;82;87;66;3;37;9;0;0;10;7;6;12;5;14;6;9;12;12;Jumeaux numériques industriels, CAO 3D et simulation augmentée par IA.
+81;amazon;Amazon;US;Grand groupe technologique hors UE;Hors Union européenne;92;37;40,2;53,8;27;0;0;0;50;21;29;9;6;4;6;6;6;10;6;8;13;6;10;11;
+82;stmicro;STMicroelectronics;FR;Industriel;Contrôle français souverain;89;36;40,4;69,8;39;1;34;24;80;0;13;2;0;0;1;13;4;6;10;9;7;23;6;10;"Semi-conducteurs embarqués et IA en périphérie (Edge AI ; inclut Rousset SAS et holding IP suisse International N.V.)."
+83;honda;Honda (Motor & Research Institute);JP;Grand groupe technologique hors UE;Hors Union européenne;86;43;50;76,6;35;9;0;0;16;1;69;10;10;6;6;2;8;3;3;9;4;2;26;7;
+84;volvo_car;Volvo Car Corporation;SE;Industriel;Union européenne (hors France);86;36;41,9;63,9;42;1;0;0;20;0;70;2;4;3;3;3;5;10;4;4;8;21;17;4;
+85;atos_bull;Atos / Bull;FR;Industriel;Contrôle français souverain;84;30;35,7;40;30;6;64;74;55;6;33;10;2;0;0;2;4;11;16;10;9;10;13;7;Calcul haute performance (HPC), sécurité et serveurs IA (Bull SAS + Atos France).
+86;basf;BASF;DE;Industriel;Union européenne (hors France);83;16;19,3;25;35;4;3;0;41;0;54;5;1;2;0;1;4;2;4;18;16;15;16;4;
+87;jio;Jio Platforms;IN;Grand groupe technologique hors UE;Hors Union européenne;80;2;2,5;;75;0;0;0;69;4;6;9;0;0;0;0;0;0;0;0;5;6;1;68;
+88;zoox;Zoox (Amazon);US;Grand groupe technologique hors UE;Hors Union européenne;79;24;30,4;39,2;21;0;0;0;28;0;61;5;0;0;0;5;0;5;12;29;7;11;4;6;
+89;raw_jp_nippon_telegraph_and_telephone;Nippon Telegraph and Telephone Corporation;JP;Grand groupe technologique hors UE;Hors Union européenne;78;55;70,5;81,6;22;2;0;0;57;2;18;18;0;0;4;2;6;5;13;8;18;16;6;0;
+90;raw_us_micron_technology;Micron Technology, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;76;15;19,7;24;4;0;0;0;71;0;13;4;3;0;0;0;0;7;8;32;22;3;0;1;
+91;airbus;Airbus;FR;Industriel;Contrôle français souverain;75;32;42,7;61,1;32;1;26;36;34;5;38;9;8;2;1;1;3;6;4;11;7;10;16;6;Aéronautique, défense, spatial et hélicoptères autonomes.
+92;orange;Orange;FR;Industriel;Contrôle français souverain;73;17;23,3;42,1;43;3;59;73;44;13;18;6;1;3;2;0;2;2;4;5;11;12;13;18;Réseaux autonomes, NLP, vision et télécoms IA.
+93;uipath;UiPath;US;Grand groupe technologique hors UE;Hors Union européenne;73;11;15,1;31,4;28;0;0;0;48;10;29;14;0;0;0;0;0;0;12;23;10;3;12;13;
+94;raw_us_deere_company;Deere & Company;US;Grand groupe technologique hors UE;Hors Union européenne;72;36;50;81,8;34;5;0;0;20;1;54;3;0;1;3;2;1;5;7;14;5;3;19;12;
+95;cisco;Cisco;US;Grand groupe technologique hors UE;Hors Union européenne;72;35;48,6;58,2;15;0;23;0;59;2;6;16;6;11;9;8;4;9;6;2;2;3;1;11;
+96;raw_us_ebay;eBay Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;71;13;18,3;17,1;25;1;0;0;35;10;32;14;1;2;7;7;10;4;5;5;5;7;13;5;
+97;raw_us_ventana_medical_systems;Ventana Medical Systems, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;71;40;56,3;84,4;16;10;0;0;9;0;68;0;1;9;11;4;6;4;6;4;10;5;5;6;
+98;raw_jp_kyocera;Kyocera Corporation;JP;Grand groupe technologique hors UE;Hors Union européenne;70;11;15,7;37;28;6;0;0;15;1;63;0;2;1;3;4;2;1;1;13;15;17;9;2;
+99;renault;Renault Group (incl. Ampere);FR;Industriel;Contrôle français souverain;70;40;57,1;75,6;19;43;36;70;7;1;62;1;0;2;1;3;2;4;15;14;10;14;4;1;Véhicule défini par logiciel, ADAS et vision embarquée (inclut Ampere SAS).
+100;univ_california;University of California (Regents);US;Recherche publique et universités;Hors Union européenne;70;14;20;42,4;29;14;0;0;51;0;25;9;2;1;0;4;1;3;9;13;8;7;15;7;
+101;palantir;Palantir Technologies;US;Grand groupe technologique hors UE;Hors Union européenne;69;17;24,6;41,2;29;0;0;0;36;27;10;8;4;6;3;5;4;6;5;1;6;10;6;13;
+102;raw_cn_honor_device;Honor Device Co., Ltd.;CN;Grand groupe technologique hors UE;Hors Union européenne;68;43;63,2;77,8;36;0;0;0;6;13;54;0;0;0;0;0;0;0;4;5;23;18;10;8;
+103;raw_ch_f_hoffmann_la_roche;F. Hoffmann-La Roche AG;CH;Grand groupe technologique hors UE;Hors Union européenne;68;24;35,3;60,9;33;43;1;0;34;2;37;7;2;1;1;0;0;2;4;13;12;13;10;10;
+104;raw_se_zenseact;Zenseact AB;SE;Industriel;Union européenne (hors France);67;24;35,8;87,5;45;0;0;0;22;0;49;1;0;0;0;0;0;0;0;8;14;15;18;12;
+105;raw_ky_lemon;Lemon Inc.;KY;Grand groupe technologique hors UE;Hors Union européenne;66;4;6,1;;61;20;0;0;39;20;21;5;0;0;0;0;0;0;0;2;3;15;18;28;
+106;nxp;NXP Semiconductors;NL;Industriel;Union européenne (hors France);66;22;33,3;51,2;21;6;3;0;35;0;31;2;1;2;5;8;6;8;8;3;4;4;11;6;
+107;raw_us_nuance_communications;Nuance Communications, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;66;12;18,2;14,3;4;1;1;0;40;44;22;3;2;5;11;2;2;21;5;1;13;1;3;0;
+108;raw_gb_bae_systems;BAE Systems PLC;GB;Grand groupe technologique hors UE;Hors Union européenne;65;4;6,2;9,1;39;0;0;0;33;1;29;7;8;0;2;2;1;1;3;5;4;13;17;9;
+109;raw_jp_rakuten_group;Rakuten Group, Inc.;JP;Grand groupe technologique hors UE;Hors Union européenne;65;25;38,5;65,2;18;0;0;0;34;7;34;4;0;0;0;0;0;0;4;19;24;6;7;5;
+110;raw_cn_zhejiang_dahua_technology;Zhejiang Dahua Technology Co., Ltd.;CN;Grand groupe technologique hors UE;Hors Union européenne;64;41;64,1;83,3;15;0;0;0;20;0;59;0;0;0;0;2;3;9;11;5;19;7;7;1;
+111;raw_de_sick;Sick AG;DE;Industriel;Union européenne (hors France);64;40;62,5;71,8;23;0;0;0;13;1;56;1;1;3;4;0;7;6;14;4;2;3;8;12;
+112;raw_us_illumina;Illumina, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;63;23;36,5;60;25;9;0;0;52;0;32;3;0;0;0;1;0;12;1;16;8;17;3;5;
+113;asml;ASML;NL;Industriel;Union européenne (hors France);61;7;11,5;15,4;22;0;0;0;55;0;6;10;0;0;0;1;0;6;7;12;13;8;6;8;Leader mondial néerlandais des machines de lithographie pour semi-conducteurs IA.
+114;raw_us_stats;STATS LLC;US;Grand groupe technologique hors UE;Hors Union européenne;61;11;18;37,5;35;2;0;0;48;1;36;12;0;0;0;1;0;4;5;6;10;19;7;9;
+115;zeiss;Carl Zeiss;DE;Industriel;Union européenne (hors France);61;27;44,3;69;24;2;0;0;21;0;40;1;0;0;1;5;6;5;3;9;8;11;9;4;
+116;audi;Audi AG;DE;Industriel;Union européenne (hors France);61;53;86,9;87,9;0;11;0;0;12;1;49;0;8;4;6;4;9;14;3;10;3;0;0;0;
+117;raw_jp_jvckenwood;JVCKenwood Corporation;JP;Grand groupe technologique hors UE;Hors Union européenne;58;37;63,8;82,6;15;0;0;0;13;0;50;0;0;0;0;0;0;5;10;8;20;9;5;1;
+118;deutsche_telekom;Deutsche Telekom;DE;Industriel;Union européenne (hors France);58;22;37,9;46,9;24;5;0;0;42;6;11;7;4;1;2;5;3;2;4;11;2;5;13;6;
+119;tsinghua;Tsinghua University;CN;Recherche publique et universités;Hors Union européenne;58;27;46,6;63;22;48;0;0;37;3;30;3;2;0;3;2;4;5;5;6;9;3;11;8;
+120;raw_us_gdm_holding;GDM Holding LLC;US;Grand groupe technologique hors UE;Hors Union européenne;57;1;1,8;;57;0;2;0;53;1;11;5;0;0;0;0;0;0;0;0;0;0;8;49;
+121;raw_us_dolby_laboratories_licensing;Dolby Laboratories Licensing Corporation;US;Grand groupe technologique hors UE;Hors Union européenne;57;27;47,4;76,2;29;11;0;0;37;2;19;0;0;0;1;4;2;3;5;6;7;8;14;7;
+122;imec;IMEC (Recherche nanoélectronique, Belgique);BE;Recherche publique et universités;Union européenne (hors France);56;24;42,9;55;13;35;0;0;43;0;13;2;1;2;1;2;5;18;8;3;3;5;4;4;Centre de recherche européen en nanoélectronique et puces IA (Louvain, Belgique).
+123;bayer;Bayer;DE;Industriel;Union européenne (hors France);56;21;37,5;30;37;6;3;0;43;2;18;3;0;0;0;0;1;1;3;5;9;16;10;11;
+124;raw_us_harman_international_industries_incorporat;Harman International Industries, Incorporated;US;Grand groupe technologique hors UE;Hors Union européenne;56;26;46,4;63,2;15;0;0;0;12;4;45;0;4;7;2;3;7;4;7;4;3;9;4;2;
+125;raw_cn_beijing_youzhuju_network_technology;BEIJING YOUZHUJU NETWORK TECHNOLOGY CO. LTD.;CN;Grand groupe technologique hors UE;Hors Union européenne;55;6;10,9;;55;13;0;0;40;15;18;8;0;0;0;0;0;0;0;0;0;10;34;11;
+126;mercedes;Mercedes-Benz / Daimler;DE;Industriel;Union européenne (hors France);55;25;45,5;85,7;39;1;0;0;13;3;40;1;1;2;0;0;1;1;2;0;9;10;14;15;
+127;raw_us_argo_ai;Argo AI, LLC;US;Grand groupe technologique hors UE;Hors Union européenne;55;15;27,3;44,4;6;0;0;0;13;0;51;2;0;0;0;0;0;1;1;7;40;6;0;0;
+128;raw_jp_clarion;Clarion Co., Ltd.;JP;Grand groupe technologique hors UE;Hors Union européenne;54;33;61,1;61,1;0;8;0;0;2;1;52;0;14;9;4;3;5;13;6;0;0;0;0;0;
+129;raw_us_raytheon_company;Raytheon Company;US;Grand groupe technologique hors UE;Hors Union européenne;54;21;38,9;51,4;16;1;0;0;24;1;30;5;6;2;3;2;2;4;5;11;3;13;3;0;
+130;raw_in_wipro;Wipro Limited;IN;Grand groupe technologique hors UE;Hors Union européenne;53;15;28,3;31,2;4;0;0;0;17;9;24;11;0;1;17;12;11;4;3;0;1;0;0;4;
+131;raw_ch_agco_international;AGCO International GmbH;CH;Grand groupe technologique hors UE;Hors Union européenne;53;1;1,9;;47;13;0;0;11;0;46;0;0;0;0;0;0;0;0;3;3;0;14;33;
+132;raw_jp_konica_minolta;KONICA MINOLTA, INC.;JP;Grand groupe technologique hors UE;Hors Union européenne;53;10;18,9;20,6;14;1;0;0;11;3;44;2;4;9;3;5;3;3;3;4;5;6;3;5;
+133;raw_us_rockwell_collins;Rockwell Collins, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;53;20;37,7;80;30;1;1;0;17;2;36;2;0;0;0;0;1;4;3;7;8;11;19;0;
+134;raw_us_genentech;Genentech, Inc.;US;Grand groupe technologique hors UE;Hors Union européenne;52;6;11,5;;34;21;0;0;27;0;28;2;0;0;0;0;0;0;0;4;14;8;15;11;
+135;nvidia;NVIDIA;US;Grand groupe technologique hors UE;Hors Union européenne;52;12;23,1;23,3;9;0;0;0;48;1;18;5;0;0;0;0;0;25;16;2;0;4;3;2;
+136;myscript;MyScript;FR;Startup, scale-up ou PME IA;Contrôle français souverain;52;30;57,7;71,8;12;1;51;52;1;28;42;0;0;2;2;11;8;2;8;6;1;1;7;4;PME/scale-up nantaise spécialisée en reconnaissance d'écriture manuscrite et NLP/IA.
+137;raw_gb_five_ai;Five AI Limited;GB;Grand groupe technologique hors UE;Hors Union européenne;48;21;43,8;65;15;0;0;0;27;0;36;20;0;0;0;0;0;3;5;12;13;10;3;2;
+138;multiverse_computing;Multiverse Computing;ES;Startup, scale-up ou PME IA;Union européenne (hors France);47;5;10,6;;40;1;3;0;39;2;1;10;0;0;0;0;0;0;0;4;3;11;12;17;Scale-up espagnole d'IA quantique et de compression de modèles de langage (Saint-Sébastien).
+139;amadeus;Amadeus;FR;Industriel;Contrôle français souverain;46;11;23,9;50;24;1;38;46;27;5;15;4;1;0;0;1;0;4;7;5;4;8;12;4;Centre R&D de Sophia-Antipolis : tarification prédictive, optimisation et NLP voyage.
+140;schneider;Schneider Electric;FR;Industriel;Contrôle français souverain;45;13;28,9;50;24;0;14;17;27;2;13;14;1;3;1;1;2;1;2;3;7;9;8;7;Gestion énergétique industrielle et automatisation IA.
+141;raw_de_leica_microsystems_cms;Leica Microsystems CMS GmbH;DE;Industriel;Union européenne (hors France);43;13;30,2;52,2;16;3;0;0;14;0;34;0;0;0;0;0;1;5;8;9;4;6;7;3;
+142;raw_se_volvo_truck;VOLVO TRUCK CORPORATION;SE;Industriel;Union européenne (hors France);42;19;45,2;92,9;19;0;7;0;14;0;28;2;0;0;0;2;0;2;3;7;9;5;7;7;
+143;zf_friedrichshafen;ZF Friedrichshafen;DE;Industriel;Union européenne (hors France);41;5;12,2;20;10;1;0;0;20;0;22;2;0;0;0;1;8;7;0;4;11;6;2;2;
+144;loreal;L'Oréal;FR;Industriel;Contrôle français souverain;40;15;37,5;64,3;14;14;15;40;16;0;34;0;0;0;0;0;1;4;1;8;12;2;9;3;Diagnostic peau/cheveux par vision par ordinateur et formulation assistée par IA.
+145;stellantis_fr;Stellantis / PSA France;FR;Industriel;Contrôle français souverain;39;19;48,7;55,6;19;3;19;39;9;2;28;0;0;0;0;1;0;4;6;7;2;8;7;4;Périmètre français (PSA Automobiles SA + Stellantis Auto SAS) : aide à la conduite et vision.
+146;infineon;Infineon Technologies;DE;Industriel;Union européenne (hors France);38;11;28,9;47,4;13;4;0;0;28;0;14;5;0;0;0;0;0;6;5;8;6;5;7;1;
+147;raw_de_trinamix;trinamiX GmbH;DE;Industriel;Union européenne (hors France);37;5;13,5;;30;0;0;0;0;0;37;0;0;0;0;0;0;0;0;4;3;9;10;11;
+148;fau_erlangen;Université Friedrich-Alexander Erlangen-Nürnberg;DE;Recherche publique et universités;Union européenne (hors France);36;10;27,8;38,1;9;29;0;0;27;0;11;3;0;0;1;2;4;3;3;8;6;3;3;3;
+149;sanofi;Sanofi;FR;Industriel;Contrôle français souverain;35;13;37,1;64,7;14;1;8;22;14;0;21;2;0;2;7;1;1;1;0;5;4;2;5;7;Découverte de médicaments et essais cliniques assistés par IA.
+150;raw_nl_signify_holding_b_v;Signify Holding B.V.;NL;Industriel;Union européenne (hors France);34;12;35,3;38,5;12;0;0;0;8;0;28;2;0;0;0;0;2;4;5;2;9;7;3;2;
+151;raw_se_tobii;Tobii AB;SE;Industriel;Union européenne (hors France);34;24;70,6;78,9;8;0;0;0;0;0;34;0;0;0;0;1;5;6;3;4;7;6;1;1;
+152;raw_ie_fotonation;FotoNation Limited;IE;Industriel;Union européenne (hors France);33;26;78,8;78,6;1;0;0;0;10;0;32;0;0;3;4;5;6;4;1;5;4;1;0;0;
+153;eth_zurich;ETH Zurich;CH;Recherche publique et universités;Hors Union européenne;32;10;31,2;28,6;11;24;0;0;24;0;9;4;0;0;0;0;0;0;4;10;7;6;5;0;
+154;raw_se_assa_abloy;ASSA ABLOY AB;SE;Industriel;Union européenne (hors France);32;19;59,4;62,5;7;0;0;0;13;1;21;0;0;0;0;1;1;1;9;4;9;1;3;3;
+155;feedzai;Feedzai;PT;Startup, scale-up ou PME IA;Union européenne (hors France);31;4;12,9;7,7;11;0;0;0;28;3;0;13;0;0;0;0;0;0;3;10;7;4;4;3;Licorne portugaise d'IA antifraude financière.
+156;safran;Safran (hors ex-Morpho);FR;Industriel;Contrôle français souverain;31;15;48,4;91,7;16;5;31;30;15;0;18;2;0;2;2;1;2;0;1;4;3;2;10;4;Aéronautique, défense, maintenance prédictive et vision embarquée.
+157;raw_ie_connaught_electronics;Connaught Electronics Ltd.;IE;Industriel;Union européenne (hors France);30;14;46,7;48;4;2;2;0;2;0;29;0;5;2;4;3;7;3;1;0;1;0;3;1;
+158;max_planck;Max-Planck-Gesellschaft;DE;Recherche publique et universités;Union européenne (hors France);28;4;14,3;33,3;15;14;2;0;13;0;15;1;3;0;0;0;0;2;2;2;4;7;5;3;
+159;raw_de_dspace;dSPACE GmbH;DE;Industriel;Union européenne (hors France);27;9;33,3;;12;0;0;0;11;0;19;2;0;0;0;0;0;0;0;1;14;4;4;4;
+160;helsing;Helsing (IA de défense);DE;Startup, scale-up ou PME IA;Union européenne (hors France);27;3;11,1;;26;0;0;0;11;0;17;1;0;0;0;0;0;0;0;0;1;5;12;9;Licorne européenne de l'IA de défense (Munich / Paris / Londres).
+161;raw_se_veoneer_sweden;Veoneer Sweden AB;SE;Industriel;Union européenne (hors France);27;15;55,6;55,6;0;0;0;0;2;0;25;0;0;0;0;2;11;7;6;1;0;0;0;0;
+162;raw_nl_navinfo_europe_b_v;NavInfo Europe B.V.;NL;Industriel;Union européenne (hors France);27;1;3,7;;15;0;0;0;26;0;8;0;0;0;0;0;0;1;0;1;10;15;0;0;
+163;grai_matter;GrAI Matter Labs;FR;Startup, scale-up ou PME IA;Startup française rachetée par un groupe étranger;26;4;15,4;19;0;0;6;26;24;0;2;0;0;0;0;0;0;8;5;8;5;0;0;0;Pépite française de puces neuromorphiques IA (Paris), rachetée par l'américain Snap Inc. fin 2023.
+164;raw_de_bsh_hausgerate;BSH Hausgeräte GmbH;DE;Industriel;Union européenne (hors France);26;7;26,9;57,1;14;1;0;0;10;2;17;2;0;0;0;2;0;1;1;3;5;3;8;3;
+165;totalenergies;TotalEnergies OneTech;FR;Industriel;Contrôle français souverain;25;6;24;;19;6;25;25;14;0;13;1;0;0;0;0;0;0;0;1;5;12;4;3;Géosciences, énergie et maintenance prédictive IA.
+166;raw_de_rohde_schwarz_kg;Rohde & Schwarz GmbH & Co. KG;DE;Industriel;Union européenne (hors France);25;15;60;83,3;9;0;0;0;18;0;6;1;0;0;0;1;2;2;7;0;4;2;5;2;
+167;raw_se_zenuity;Zenuity AB;SE;Industriel;Union européenne (hors France);24;11;45,8;52,4;1;1;0;0;6;0;20;1;0;0;0;0;0;10;5;6;2;0;0;1;
+168;inria;INRIA (Institut national de recherche en numérique);FR;Recherche publique et universités;Contrôle français souverain;24;10;41,7;66,7;14;24;24;24;2;0;22;1;1;0;2;0;0;1;2;0;4;9;4;1;Institut national dédié aux sciences du numérique, fort en machine learning, vision et valorisation startups.
+169;raw_de_roche_diagnostics;Roche Diagnostics GmbH;DE;Industriel;Union européenne (hors France);24;9;37,5;80;13;24;1;0;13;2;14;4;1;0;0;0;0;0;1;3;6;6;3;4;
+170;raw_de_elektrobit_automotive;Elektrobit Automotive GmbH;DE;Industriel;Union européenne (hors France);23;8;34,8;50;7;1;0;0;12;0;13;2;0;0;0;1;0;4;9;0;2;2;2;3;
+171;raw_nl_innatera_nanosystems_b_v;Innatera Nanosystems B.V.;NL;Industriel;Union européenne (hors France);21;6;28,6;;17;0;0;0;20;0;1;1;0;0;0;0;0;0;2;0;2;1;10;6;
+172;dental_monitoring;Dental Monitoring;FR;Startup, scale-up ou PME IA;Contrôle français souverain;21;14;66,7;72,2;3;0;21;21;6;0;16;0;0;0;6;0;4;1;6;1;0;0;3;0;Licorne française de suivi orthodontique par vision par ordinateur et IA.
+173;raw_de_aumovio_germany;AUMOVIO Germany GmbH;DE;Industriel;Union européenne (hors France);20;0;0;;20;1;0;0;17;1;2;2;0;0;0;0;0;0;0;0;0;0;3;17;
+174;essilor;EssilorLuxottica (Essilor International);FR;Industriel;Contrôle français souverain;20;8;40;46,2;5;1;17;20;9;0;12;3;0;1;1;3;0;3;3;2;2;2;3;0;Optique, vision et lunettes intelligentes.
+175;raw_se_autoliv_development;Autoliv Development AB;SE;Industriel;Union européenne (hors France);20;8;40;50;4;0;1;0;4;0;16;0;2;3;4;7;0;0;0;0;0;2;0;2;
+176;inserm;Inserm (Recherche médicale);FR;Recherche publique et universités;Contrôle français souverain;20;7;35;58,3;6;20;20;20;12;0;8;1;0;0;2;4;3;0;0;3;2;1;3;2;Recherche biomédicale publique, IA appliquée à l'imagerie clinique et aux biomarqueurs.
+177;raw_ie_dolby_international;Dolby International AB;IE;Industriel;Union européenne (hors France);19;9;47,4;;11;7;0;0;19;0;0;3;0;0;0;0;0;0;0;0;8;1;4;6;
+178;biomerieux;bioMérieux;FR;Industriel;Contrôle français souverain;19;6;31,6;42,9;7;10;16;19;1;0;19;0;1;0;2;1;0;2;0;1;5;1;3;3;Diagnostic in vitro et microbiologie par vision IA.
+179;raw_se_spotify;Spotify AB;SE;Industriel;Union européenne (hors France);19;11;57,9;62,5;2;0;0;0;13;5;1;1;1;0;0;1;3;7;4;0;1;1;0;1;
+180;epfl;EPFL Lausanne;CH;Recherche publique et universités;Hors Union européenne;18;6;33,3;50;4;4;3;1;9;1;8;1;0;0;3;1;1;2;1;2;4;0;3;1;
+181;sorbonne_univ;Sorbonne Université;FR;Recherche publique et universités;Contrôle français souverain;18;4;22,2;50;8;18;18;18;11;0;7;2;0;0;1;3;2;0;0;2;2;2;4;2;Université de recherche parisienne, forte en imagerie médicale, robotique et apprentissage.
+182;raw_de_brainlab;Brainlab AG;DE;Industriel;Union européenne (hors France);18;13;72,2;100;5;0;0;0;3;0;15;0;0;1;0;0;2;1;4;1;4;2;0;3;
+183;raw_nl_movidius;MOVIDIUS LTD.;NL;Industriel;Union européenne (hors France);18;6;33,3;35,7;3;0;0;0;15;0;12;0;0;0;0;0;4;1;9;0;1;1;1;1;
+184;raw_dk_milestone_systems_a_s;Milestone Systems A/S;DK;Industriel;Union européenne (hors France);17;0;0;;15;0;0;0;3;0;14;0;0;0;0;0;0;0;0;0;2;6;5;4;
+185;raw_mt_umnai;Umnai Limited;MT;Industriel;Union européenne (hors France);17;0;0;0;1;0;0;0;17;0;0;13;0;0;0;0;0;0;0;6;10;1;0;0;
+186;raw_be_vito;VITO NV;BE;Industriel;Union européenne (hors France);17;4;23,5;28,6;7;1;0;0;10;0;9;2;0;0;1;2;0;0;2;2;3;3;3;1;
+187;raw_it_datalogic_ip_tech_s_r_l;Datalogic IP TECH S.r.l.;IT;Industriel;Union européenne (hors France);17;6;35,3;75;8;0;0;0;0;0;17;0;1;2;1;2;1;0;1;0;1;1;4;3;
+188;isorg;ISORG;FR;Startup, scale-up ou PME IA;Contrôle français souverain;17;4;23,5;40;2;1;17;17;0;0;17;0;0;1;0;0;1;2;4;2;5;2;0;0;Deeptech grenobloise issue du CEA-Liten : capteurs optiques et biométrie IA.
+189;mipsology;Mipsology;FR;Startup, scale-up ou PME IA;Startup française rachetée par un groupe étranger;16;3;18,8;25;0;0;16;16;16;0;0;0;0;0;0;0;0;0;8;4;4;0;0;0;Startup française d'accélération de réseaux de neurones sur FPGA (Palaiseau), rachetée par l'américain AMD en 2023.
+190;raw_de_cariad;CARIAD SE;DE;Industriel;Union européenne (hors France);16;4;25;;12;10;0;0;7;0;11;0;0;0;0;0;0;0;0;1;3;1;3;8;
+191;raw_de_claas_selbstfahrende_erntemaschinen;CLAAS Selbstfahrende Erntemaschinen GmbH;DE;Industriel;Union européenne (hors France);16;3;18,8;14,3;8;0;0;0;2;1;14;0;0;0;0;2;1;0;0;4;1;5;2;1;
+192;raw_nl_irdeto_b_v;Irdeto B.V.;NL;Industriel;Union européenne (hors France);15;4;26,7;;8;0;0;0;12;0;4;2;0;0;0;0;0;1;0;3;3;6;2;0;
+193;alcatel_lucent;Alcatel-Lucent (avant intégration Nokia);FR;Industriel;Filiale en France de groupe étranger;15;3;20;20;0;1;2;15;7;0;8;2;4;1;3;6;1;0;0;0;0;0;0;0;Dépôts historiques avant bascule de la propriété intellectuelle vers Nokia (Finlande).
+194;imt;Institut Mines-Télécom (IMT);FR;Recherche publique et universités;Contrôle français souverain;15;6;40;75;7;8;14;15;13;0;4;3;0;0;0;0;0;1;4;3;0;2;0;5;Réseau d'écoles d'ingénieurs télécoms et numérique.
+195;raw_se_stoneridge_electronics;Stoneridge Electronics AB;SE;Industriel;Union européenne (hors France);15;4;26,7;;9;0;0;0;2;0;13;0;0;0;0;0;1;0;0;3;2;2;6;1;
+196;raw_ie_eaton_intelligent_power;Eaton Intelligent Power Limited;IE;Industriel;Union européenne (hors France);15;2;13,3;;9;0;1;0;7;1;6;5;0;0;0;0;0;0;0;2;4;6;2;1;
+197;raw_de_still;STILL GmbH;DE;Industriel;Union européenne (hors France);15;2;13,3;;11;2;0;0;5;0;13;0;0;0;0;0;2;0;0;0;2;4;3;4;
+198;raw_nl_promaton_holding_b_v;Promaton Holding B.V.;NL;Industriel;Union européenne (hors France);14;5;35,7;38,5;1;0;0;0;9;0;10;0;0;0;0;0;4;4;4;1;0;0;1;0;
+199;raw_se_cellavision;CellaVision AB;SE;Industriel;Union européenne (hors France);14;2;14,3;;10;0;0;0;5;0;13;0;0;1;0;0;0;0;1;0;2;5;2;3;
+200;raw_ie_everseen;Everseen Limited;IE;Industriel;Union européenne (hors France);14;9;64,3;80;2;0;0;0;2;0;14;0;0;0;0;0;0;1;5;4;2;0;2;0;
+201;raw_es_consejo_superior_de_investigaciones_cienti;Consejo Superior De Investigaciones Científicas;ES;Industriel;Union européenne (hors France);13;2;15,4;20;3;10;2;2;8;0;6;0;4;2;0;2;0;0;1;1;0;0;2;1;
+202;raw_nl_nederlandse_organisatie_voor_toegepast_nat;Nederlandse Organisatie voor toegepast-natuurwetenschappelijk Onderzoek TNO;NL;Industriel;Union européenne (hors France);13;4;30,8;40;3;2;0;0;1;0;12;0;2;1;0;2;3;1;1;0;0;0;3;0;
+203;raw_de_aumovio_autonomous_mobility_germany;AUMOVIO Autonomous Mobility Germany GmbH;DE;Industriel;Union européenne (hors France);13;0;0;;13;5;0;0;4;0;10;0;0;0;0;0;0;0;0;0;0;0;8;5;
+204;raw_dk_3shape_a_s;3Shape A/S;DK;Industriel;Union européenne (hors France);13;4;30,8;;9;0;0;0;8;0;6;0;0;1;0;0;0;1;1;0;1;1;1;7;
+205;raw_it_politecnico_di_milano;Politecnico di Milano;IT;Recherche publique et universités;Union européenne (hors France);13;5;38,5;;7;8;0;0;8;0;5;0;0;0;0;0;0;1;2;0;3;3;2;2;
+206;sagemcom;Sagemcom;FR;Industriel;Contrôle français souverain;13;8;61,5;55,6;4;0;13;13;6;0;7;0;4;1;0;0;0;2;1;1;0;1;2;1;
+207;univ_paris_saclay;Université Paris-Saclay;FR;Recherche publique et universités;Contrôle français souverain;13;0;0;;9;13;13;13;12;0;2;0;0;0;0;0;0;1;0;1;2;4;4;1;Pôle universitaire majeur du plateau de Saclay.
+208;raw_se_sartorius_stedim_data_analytics;Sartorius Stedim Data Analytics AB;SE;Industriel;Union européenne (hors France);13;4;30,8;50;4;2;1;0;8;0;5;4;0;0;0;0;0;2;3;1;3;3;0;1;
+209;raw_be_katholieke_universiteit_leuven;Katholieke Universiteit Leuven;BE;Recherche publique et universités;Union européenne (hors France);13;7;53,8;58,3;1;13;0;0;5;0;8;0;1;1;2;1;2;2;2;1;0;0;0;1;
+210;raw_de_man_truck_bus;MAN Truck & Bus AG;DE;Industriel;Union européenne (hors France);13;8;61,5;58,3;0;6;0;0;0;0;13;0;1;1;0;1;0;2;5;2;1;0;0;0;
+211;raw_fi_elisa_oyj;Elisa Oyj;FI;Industriel;Union européenne (hors France);13;3;23,1;;11;0;0;0;9;4;0;1;0;0;0;0;0;0;0;0;2;3;5;3;
+212;saint_gobain;Saint-Gobain;FR;Industriel;Contrôle français souverain;12;3;25;;8;0;6;12;4;0;9;1;0;0;0;0;0;0;2;2;0;3;4;1;
+213;bic;Société BIC;FR;Industriel;Contrôle français souverain;12;2;16,7;14,3;1;0;5;12;0;4;11;0;0;0;0;0;0;1;1;5;4;1;0;0;
+214;sncf;SNCF;FR;Industriel;Contrôle français souverain;12;2;16,7;20;6;0;12;12;1;2;9;0;1;0;0;0;0;0;1;3;1;1;1;4;
+215;pasqal;Pasqal;FR;Startup, scale-up ou PME IA;Contrôle français souverain;11;0;0;;10;0;6;7;10;0;0;2;0;0;0;0;0;0;0;0;1;3;6;1;Champion français du calcul quantique à atomes neutres (brevets hybrides IA/quantique inclus ici hors quantique pur).
+216;another_brain;AnotherBrain;FR;Startup, scale-up ou PME IA;Contrôle français souverain;11;1;9,1;16,7;4;0;11;11;3;0;8;0;0;0;0;0;0;2;4;0;1;2;2;0;Startup parisienne d'IA frugale et explicable bio-inspirée.
+217;univ_grenoble;Université Grenoble Alpes;FR;Recherche publique et universités;Contrôle français souverain;10;2;20;;2;10;10;10;7;1;2;1;0;0;0;1;0;0;1;0;6;1;0;1;Écosystème grenoblois en synergie directe avec le CEA-Leti et l'INRIA.
+218;guerbet;Guerbet;FR;Industriel;Contrôle français souverain;10;2;20;;4;2;9;10;6;0;5;0;0;0;0;0;0;0;0;2;4;2;1;1;
+219;imra_europe;IMRA Europe (groupe Aisin / Toyota);FR;Industriel;Filiale en France de groupe étranger;10;4;40;44,4;0;2;8;10;8;0;7;0;0;0;1;0;3;2;2;1;1;0;0;0;Centre R&D basé à Sophia-Antipolis détenu par le groupe japonais Aisin / Toyota.
+220;prophesee;Prophesee (incl. ex-Chronocam);FR;Startup, scale-up ou PME IA;Contrôle français souverain;9;2;22,2;28,6;2;2;9;9;1;0;9;0;0;0;0;0;1;1;4;1;0;1;0;1;Deeptech parisienne de capteurs de vision neuromorphique événementielle.
+221;bcom;IRT b<>com (Fondation B-COM);FR;Recherche publique et universités;Contrôle français souverain;9;1;11,1;;6;3;9;9;7;0;3;1;0;0;0;0;0;0;1;0;2;5;1;0;Institut de recherche technologique numérique basé à Rennes.
+222;polytechnique;École Polytechnique;FR;Recherche publique et universités;Contrôle français souverain;9;2;22,2;;5;9;9;9;6;0;2;2;0;0;0;0;0;0;1;2;1;4;0;1;Grande école d'ingénieurs (Institut Polytechnique de Paris).
+223;ifpen;IFP Energies nouvelles;FR;Recherche publique et universités;Contrôle français souverain;9;3;33,3;;3;0;9;9;7;0;3;0;0;0;0;0;0;0;0;2;4;1;2;0;Organisme public de recherche énergie, mobilité et géosciences IA.
+224;alstom;Alstom;FR;Industriel;Contrôle français souverain;9;4;44,4;57,1;2;3;5;9;2;0;7;0;1;1;1;1;0;0;3;0;0;2;0;0;
+225;grenoble_inp;Grenoble INP (Institut polytechnique de Grenoble);FR;Recherche publique et universités;Contrôle français souverain;8;3;37,5;;2;8;7;8;5;1;3;1;2;0;0;0;0;0;0;1;3;1;0;1;Établissement public d'ingénierie de Grenoble.
+226;edf;EDF (Électricité de France);FR;Industriel;Contrôle français souverain;8;2;25;20;3;2;8;8;6;0;1;1;0;2;0;0;0;2;1;0;0;0;2;1;
+227;univ_toulouse3;Université Toulouse III - Paul Sabatier;FR;Recherche publique et universités;Contrôle français souverain;8;1;12,5;;6;8;8;8;5;0;1;2;0;0;0;0;0;0;0;0;2;0;5;1;Pôle toulousain (ANITI, aéronautique, santé).
+228;solystic;Solystic;FR;Industriel;Contrôle français souverain;8;7;87,5;100;1;0;8;8;0;0;8;0;1;0;1;3;1;0;1;0;0;0;0;1;
+229;worldline;Worldline;FR;Industriel;Contrôle français souverain;8;1;12,5;;4;2;8;8;6;0;2;0;0;0;0;0;0;1;1;1;1;0;2;2;
+230;owkin;Owkin (FR + holding Owkin, Inc. US);FR;Startup, scale-up ou PME IA;Startup française avec holding IP aux États-Unis;8;2;25;;3;1;8;3;4;0;6;0;0;0;0;0;0;0;2;0;3;1;1;1;Licorne franco-américaine d'IA biomédicale : majorité de ses brevets EP déposée via sa maison-mère américaine Owkin, Inc.
+231;univ_aix_marseille;Aix-Marseille Université;FR;Recherche publique et universités;Contrôle français souverain;7;4;57,1;;3;7;7;7;4;0;3;1;0;0;0;1;2;0;0;0;1;1;1;1;
+232;aldebaran;Aldebaran Robotics;FR;Startup, scale-up ou PME IA;Startup française rachetée par un groupe étranger;7;2;28,6;28,6;0;0;7;7;6;3;1;0;6;1;0;0;0;0;0;0;0;0;0;0;Pionnier français de la robotique humanoïde IA, passé sous contrôle japonais (SoftBank) puis allemand (United Robotics).
+233;chanel;Chanel;FR;Industriel;Contrôle français souverain;7;2;28,6;33,3;1;0;7;7;2;0;7;0;0;0;0;0;4;1;0;1;0;0;0;1;
+234;raw_fr_bioaster;Bioaster;FR;Industriel;Contrôle français souverain;7;3;42,9;;3;7;7;7;1;0;7;0;0;0;0;0;0;0;0;0;4;0;2;1;
+235;univ_montpellier;Université de Montpellier;FR;Recherche publique et universités;Contrôle français souverain;6;2;33,3;;3;6;6;6;4;0;3;0;0;0;0;0;0;0;0;2;1;3;0;0;
+236;caranx;Caranx Medical;FR;Startup, scale-up ou PME IA;Contrôle français souverain;6;0;0;;6;0;6;6;4;0;2;0;0;0;0;0;0;0;0;0;0;1;3;2;
+237;suez;Suez;FR;Industriel;Contrôle français souverain;6;5;83,3;100;0;0;6;6;5;0;1;2;0;0;2;0;0;1;1;1;1;0;0;0;
+238;imprimerie_nat;IN Groupe (Imprimerie Nationale);FR;Industriel;Contrôle français souverain;6;3;50;;0;0;6;6;0;0;6;0;0;0;0;0;0;0;1;2;3;0;0;0;
+239;ap_hp;AP-HP (Assistance Publique - Hôpitaux de Paris);FR;Recherche publique et universités;Contrôle français souverain;6;1;16,7;;2;6;6;6;2;0;5;0;0;0;0;1;1;0;0;2;0;0;1;1;
+240;ovh;OVHcloud;FR;Industriel;Contrôle français souverain;6;3;50;;2;0;6;6;6;0;0;2;0;0;0;0;0;2;1;0;1;0;1;1;
+241;univ_bordeaux;Université de Bordeaux;FR;Recherche publique et universités;Contrôle français souverain;5;3;60;;1;5;5;5;3;0;2;0;0;1;0;1;0;0;1;0;1;0;1;0;
+242;datakalab;Datakalab;FR;Startup, scale-up ou PME IA;Contrôle français souverain;5;0;0;;1;2;5;5;5;0;0;0;0;0;0;0;0;0;0;1;3;1;0;0;Startup parisienne de vision par ordinateur embarquée et d'analyse vidéo.
+243;raw_fr_surys;SURYS;FR;Industriel;Contrôle français souverain;5;3;60;;0;0;5;5;0;0;5;0;0;0;0;0;0;0;2;2;1;0;0;0;
+244;openai;OpenAI;US;Grand groupe technologique hors UE;Hors Union européenne;5;0;0;;5;0;0;0;4;1;1;1;0;0;0;0;0;0;0;0;0;0;0;5;
+245;raw_fr_smiths_detection_france;Smiths Detection France S.A.S.;FR;Industriel;Contrôle français souverain;5;1;20;;2;0;5;5;2;0;4;0;0;0;0;0;0;0;1;1;1;2;0;0;
+246;univ_lille;Université de Lille;FR;Recherche publique et universités;Contrôle français souverain;5;3;60;;1;5;5;5;5;0;0;0;0;0;0;0;1;1;1;0;1;0;1;0;
+247;aryballe;Aryballe;FR;Startup, scale-up ou PME IA;Contrôle français souverain;4;0;0;;2;0;4;4;4;0;0;1;0;0;0;0;0;0;0;1;1;2;0;0;
+248;raw_fr_institut_national_polytechnique_de_toulous;Institut National Polytechnique de Toulouse;FR;Recherche publique et universités;Contrôle français souverain;4;1;25;;3;4;4;4;2;0;0;2;0;0;0;0;0;0;0;0;1;0;3;0;
+249;aleph_alpha;Aleph Alpha;DE;Startup, scale-up ou PME IA;Union européenne (hors France);4;0;0;;4;0;0;0;3;2;0;1;0;0;0;0;0;0;0;0;0;0;1;3;
+250;raw_fr_cy_cergy_paris_universite;CY Cergy Paris Université;FR;Recherche publique et universités;Contrôle français souverain;4;2;50;;1;4;4;4;3;0;2;0;0;0;0;0;0;1;1;1;0;0;1;0;
+251;raw_fr_universite_jean_monnet_saint_etienne;Université Jean Monnet Saint-Étienne;FR;Recherche publique et universités;Contrôle français souverain;4;0;0;;4;4;4;4;2;0;3;0;0;0;0;0;0;0;0;0;0;1;2;1;
+252;fortia;Fortia Financial Solutions;FR;Startup, scale-up ou PME IA;Contrôle français souverain;4;0;0;;0;0;4;4;2;3;0;0;0;0;0;0;3;0;1;0;0;0;0;0;
+253;raw_fr_avantix;Avantix;FR;Industriel;Contrôle français souverain;4;3;75;;0;0;4;4;4;0;1;0;0;0;0;0;3;1;0;0;0;0;0;0;
+254;ummon;Ummon HealthTech;FR;Startup, scale-up ou PME IA;Contrôle français souverain;4;0;0;;3;0;4;4;1;0;3;0;0;0;0;0;0;0;0;0;1;2;1;0;
+255;quantum_surgical;Quantum Surgical;FR;Startup, scale-up ou PME IA;Contrôle français souverain;4;2;50;;1;0;4;4;4;0;0;0;0;0;0;0;0;0;1;2;0;1;0;0;
+256;arianegroup;ArianeGroup;FR;Industriel;Contrôle français souverain;4;0;0;;3;1;4;4;2;0;2;0;0;0;0;0;0;0;0;0;1;0;1;2;
+257;raw_fr_universite_de_bretagne_sud;Universite De Bretagne Sud;FR;Recherche publique et universités;Contrôle français souverain;4;0;0;;0;2;4;4;3;0;1;0;1;0;0;1;0;0;0;0;2;0;0;0;
+258;raw_fr_universite_de_technologie_de_troyes;Université de Technologie de Troyes;FR;Recherche publique et universités;Contrôle français souverain;4;1;25;;0;1;4;4;1;0;3;0;1;0;2;0;0;0;1;0;0;0;0;0;
+259;invoxia;Invoxia;FR;Startup, scale-up ou PME IA;Contrôle français souverain;4;2;50;;0;0;4;4;3;0;1;0;0;0;0;0;0;1;0;1;2;0;0;0;
+260;raw_fr_institut_gustave_roussy;Institut Gustave Roussy;FR;Recherche publique et universités;Contrôle français souverain;4;0;0;;2;3;4;4;2;0;2;0;0;0;0;0;0;0;0;1;1;2;0;0;
+261;centralesupelec;CentraleSupélec;FR;Recherche publique et universités;Contrôle français souverain;4;0;0;;3;3;4;4;3;0;1;0;0;0;1;0;0;0;0;0;0;2;0;1;
+262;framatome;Framatome;FR;Industriel;Contrôle français souverain;3;1;33,3;;0;0;3;3;3;0;1;0;0;0;0;0;0;0;1;0;2;0;0;0;
+263;raw_fr_medtech;Medtech SA;FR;Industriel;Contrôle français souverain;3;0;0;;0;0;1;3;2;0;1;0;0;0;0;1;1;0;0;1;0;0;0;0;
+264;wandercraft;Wandercraft;FR;Startup, scale-up ou PME IA;Contrôle français souverain;3;1;33,3;;1;0;3;3;3;0;0;0;0;0;0;0;0;0;0;1;1;0;1;0;
+265;raw_fr_parrot_drones;Parrot Drones;FR;Industriel;Contrôle français souverain;3;0;0;;0;0;3;3;2;0;2;0;0;0;0;2;1;0;0;0;0;0;0;0;
+266;raw_fr_institut_polytechnique_de_bordeaux;Institut Polytechnique de Bordeaux;FR;Recherche publique et universités;Contrôle français souverain;3;2;66,7;;1;3;3;3;2;0;1;0;0;0;0;0;0;0;1;0;1;0;1;0;
+267;snips;Snips;FR;Startup, scale-up ou PME IA;Startup française rachetée par un groupe étranger;3;0;0;;0;0;3;3;2;1;0;1;0;0;1;0;1;1;0;0;0;0;0;0;Startup française d'assistant vocal IA embarqué, rachetée par l'américain Sonos en 2019.
+268;zama;Zama;FR;Startup, scale-up ou PME IA;Contrôle français souverain;3;1;33,3;;2;0;3;3;3;0;0;0;0;0;0;0;0;0;0;1;0;1;1;0;Licorne française du chiffrement homomorphe appliqué à l'IA confidentielle.
+269;univ_lorraine;Université de Lorraine;FR;Recherche publique et universités;Contrôle français souverain;3;2;66,7;;0;1;3;3;2;0;1;0;1;0;0;1;0;0;0;1;0;0;0;0;
+270;extrality;Extrality;FR;Startup, scale-up ou PME IA;Contrôle français souverain;3;0;0;;2;0;3;3;3;0;0;0;0;0;0;0;0;0;0;1;0;2;0;0;
+271;air_liquide;Air Liquide;FR;Industriel;Contrôle français souverain;3;2;66,7;;0;0;0;3;3;0;0;0;0;0;0;0;0;1;1;0;1;0;0;0;
+272;raw_fr_exel_industries;Exel Industries;FR;Industriel;Contrôle français souverain;3;0;0;;2;0;2;3;1;0;2;0;0;0;0;0;0;0;1;0;0;1;1;0;
+273;lighton;LightOn;FR;Startup, scale-up ou PME IA;Contrôle français souverain;1;0;0;;0;0;1;1;1;0;0;0;0;0;0;0;0;0;1;0;0;0;0;0;
