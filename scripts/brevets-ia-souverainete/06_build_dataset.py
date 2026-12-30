@@ -423,6 +423,16 @@ PUBLIC_KEYWORDS = re.compile(
 
 PRIVATE_CORP_RE = re.compile(r"\b(gmbh|inc|llc|ltd|limited|corp|corporation|co ltd|k k|sas|sasu|s a s|sarl|plc|ag|nv|bv)\b")
 
+# Filtre RGPD : detecte les noms individuels (ex. "Wiles, Timothy M.") sans statut de personne morale
+PERSON_NAME_RE = re.compile(r"^[A-ZÀ-Ÿ][a-zà-ÿ\-']+(?:\s+[A-ZÀ-Ÿ][a-zà-ÿ\-']+)?,\s+[A-ZÀ-Ÿ][a-zà-ÿ\.]+")
+CORP_HINT_RE = re.compile(r"\b(inc|llc|ltd|limited|corp|corporation|gmbh|ag|sa|sas|sasu|sarl|bv|nv|ab|oy|plc|se|spa|srl|co|group|holding|holdings|technologies|technology|systems|labs|laboratories|research|institute|institut|universit|centre|center|fondation|foundation|hospital|hopital|solutions|services|industries|software|electronics|semiconductor|robotics|medical|health|automotive|motors|energy|telecom|communications|network|networks|bank|financial|company|cie)\b", re.I)
+
+def is_individual_person(raw_name):
+    s = re.sub(r"\s+", " ", (raw_name or "").replace("\n", " ")).strip()
+    if CORP_HINT_RE.search(s):
+        return False
+    return bool(PERSON_NAME_RE.match(s))
+
 def classify_entity(raw_name, raw_cc):
     clean = re.sub(r"\s+", " ", (raw_name or "").replace("\n", " ")).strip()
     nk = norm_key(clean)
@@ -704,6 +714,8 @@ for r in ai_recs:
             for cc in ap_ccs_set:
                 fr_leak_dest_country[cc] += 1
             for cid, (label, cc, cat, ctrl, note, raw_cc) in app_entities.items():
+                if is_individual_person(label):
+                    continue
                 lk = fr_leak_by_entity[cid]
                 lk["n"] += 1
                 lk["name"] = label
@@ -719,9 +731,13 @@ for r in ai_recs:
                     lk["sample_titles"].append(f"EP{r['pub_num']}: {title[:110]}")
 
         if "FR" in ap_ccs_set and "FR" not in inv_ccs_set:
-            for cid, (label, cc, cat, ctrl, note, raw_cc) in app_entities.items():
-                if raw_cc == "FR":
-                    fr_inflow_by_entity[cid] += 1
+            seen_fr_cids = set()
+            for a in r["applicants"]:
+                if a["country"] == "FR":
+                    cid_fr = classify_entity(a["name"], a["country"])[0]
+                    if cid_fr not in seen_fr_cids:
+                        seen_fr_cids.add(cid_fr)
+                        fr_inflow_by_entity[cid_fr] += 1
 
 # Sort entity samples by most recent date & keep top 4
 for e in entities.values():

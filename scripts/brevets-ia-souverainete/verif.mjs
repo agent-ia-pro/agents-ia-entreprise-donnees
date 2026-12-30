@@ -293,8 +293,13 @@ if (fs.existsSync(path.join(SITE_DIR, 'src/data/brevets-ia.json'))) {
   }
 }
 
-// Controle 7 : RGPD (aucun champ inventor_name dans sortie ni dans raw JSONL)
+// Controle 7 : RGPD (aucun champ inventor_name dans sortie ni dans raw JSONL, aucun deposant personne physique)
 check('rgpd_no_inventor_names_jsonl', allRecs.some((r) => 'inventor_names' in r || 'inventors' in r), false);
+const personLeakRe = /^[A-ZÀ-Ÿ][a-zà-ÿ\-']+(?:\s+[A-ZÀ-Ÿ][a-zà-ÿ\-']+)?,\s+[A-ZÀ-Ÿ][a-zà-ÿ\.]+/;
+const corpHintRe = /\b(inc|llc|ltd|limited|corp|corporation|gmbh|ag|sa|sas|sasu|sarl|bv|nv|ab|oy|plc|se|spa|srl|co|group|holding|holdings|technologies|technology|systems|labs|laboratories|research|institute|institut|universit|centre|center|fondation|foundation|hospital|hopital|solutions|services|industries|software|electronics|semiconductor|robotics|medical|health|automotive|motors|energy|telecom|communications|network|networks|bank|financial|company|cie|incorporated)\b/i;
+const isPerson = (n) => personLeakRe.test(n) && !corpHintRe.test(n);
+check('rgpd_no_person_in_fuites', D.souverainete.fr_fuites_top_acteurs.some((x) => isPerson(x.nom)), false);
+check('rgpd_no_person_in_deposants', DEP.some((x) => isPerson(x.nom)), false);
 const rawSiteJson = fs.existsSync(path.join(SITE_DIR, 'src/data/brevets-ia.json'))
   ? fs.readFileSync(path.join(SITE_DIR, 'src/data/brevets-ia.json'), 'utf8')
   : fs.readFileSync(path.join(DATA_DIR, 'sortie/donnees.json'), 'utf8');
